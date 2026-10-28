@@ -88,48 +88,15 @@
         },
         "contact": {
             "title": "contact",
-            "description": "This contact form is intended for organisations and experts wishing to contribute, follow the initiative, or better understand its scope.",
-            "form": {
-                "personal": {
-                    "title": "contact details",
-                    "name": {
-                        "label": "First name/Last name"
-                    },
-                    "phone": {
-                        "label": "Phone"
-                    },
-                    "email": {
-                        "label": "E-mail adress"
-                    }
+            "description": "This section is intended for anyone wishing to contribute, participate, join or ask any question regarding our work & its scope. Experts, partners, organizations, your feedbacks are very valuable!",
+            "message": {
+                "text": "We would love to hear about your challenges & needs, let's unlock the situation together! Contact us directly through the following email & stay in touch with our activities.",
+                "email": {
+                    "address": "contact{'@'}naknow.eco"
                 },
-                "company": {
-                    "title": "company",
-                    "sector": {
-                        "label": "Sector of activity"
-                    },
-                    "name": {
-                        "label": "Name of your organisation"
-                    },
-                    "yourTitle": {
-                        "label": "Title"
-                    }
-                },
-                "request": {
-                    "title": "your request",
-                    "requirement": {
-                        "label": "Your business requirement"
-                    },
-                    "subject": {
-                        "label": "Subject of the message"
-                    },
-                    "message": {
-                        "label": "Message"
-                    }
-                },
-                "send": {
-                    "button": "Send",
-                    "success": "Your form has been successfully sent!",
-                    "error": "Something went wrong while sending your message. Please try again later."
+                "linkedin": {
+                    "link": "https://www.linkedin.com/company/naknow-eco",
+                    "text": "Follow us on LinkedIn"
                 }
             }
         },
@@ -287,7 +254,8 @@
                             "text": [
                                 "naKnow will be maintained by a staff responsible for infrastructure and tools, IT development, updates, support, community engagement and management, administration, and handling legal matters. We plan to fund these staff members and activities through membership fees, training licenses, and other sources of revenue (sponsorships, donations, grants, etc – see “Business Model”).",
                                 "naKnow evolutions / new workgroups will be funded by new projects."
-                            ]
+                            ],
+                            "text-plural": "naKnow evolutions / new workgroups will be funded by new projects."
                         }
                     }
                 ]

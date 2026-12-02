@@ -70,7 +70,7 @@
       <ui-container-box class="conclusion" color="light" spacing="lg">
         <h3>{{ $t("home.goal.conclusion") }}</h3>
       </ui-container-box>
-      <ui-icon-lines class="background" color="gold" />
+      <ui-icon-lines class="background" color="blue" />
     </div>
   </section>
 </template>
@@ -214,7 +214,7 @@
 
     .earth {
       align-self: flex-end;
-      width: 60%;
+      width: 30%;
       height: auto;
       z-index: 2;
     }
@@ -297,6 +297,7 @@
       width: clamp(50%, 28rem, 80%);
       height: calc(100% + 8rem);
       z-index: $z-background;
+      opacity: 0.4;
     }
   }
 }

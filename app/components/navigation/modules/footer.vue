@@ -2,11 +2,6 @@
   <footer>
     <div>
       <svgo-naknow-full filled class="naknow-logo" />
-      <div class="social">
-        <nuxt-link to="https://www.linkedin.com/company/naknow-eco" target="_blank"><svgo-social-linkedin filled class="social-icon" /></nuxt-link>
-        <span> | </span>
-        <nuxt-link to="mailto:contact@naknow.eco">contact@naknow.eco</nuxt-link>
-      </div>
     </div>
     <div>
       <p class="copyright">{{ $t('footer.copyright') }}</p>
@@ -48,23 +43,15 @@ footer {
     .naknow-logo {
       width: 10rem;
       height: auto;
+
+      /* white text variant for the dark footer (gold accents keep their fill) */
+      :deep([fill='#023758']) {
+        fill: $white-light;
+      }
     }
 
     .copyright {
       white-space: pre;
-    }
-
-    .social {
-      display: flex;
-      flex-direction: row;
-      gap: 1rem;
-      align-items: center;
-      z-index: 1;
-
-      .social-icon {
-        width: 2rem;
-        height: auto;
-      }
     }
   }
 

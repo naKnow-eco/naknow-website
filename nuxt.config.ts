@@ -67,6 +67,11 @@ export default defineNuxtConfig({
     },
   },
 
+  // Ship source maps so "valid-source-maps" passes and stack traces stay readable.
+  sourcemap: {
+    client: true,
+  },
+
   css: [
     './styles/partial/main.css',
     './styles/partial/display-fix.css',

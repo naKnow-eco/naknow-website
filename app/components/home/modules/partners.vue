@@ -46,7 +46,7 @@ import { PARTNERS } from '@/domains/partners';
     align-items: stretch;
     grid-template-columns: repeat(3, auto);
 
-    @add-mixin media gt-WXGA2 {
+    @add-mixin media desktop {
       grid-template-columns: repeat(6, auto);
     }
 

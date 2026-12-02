@@ -1,5 +1,9 @@
 <template>
   <section class="roadmap" id="mission">
+    <div class="chapter">
+      <h2 class="chapter-title">{{ $t('header.links.mission') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
+    </div>
     <div class="header">
       <h2>{{ $t("home.roadmap.title") }}</h2>
       <div class="objectives">
@@ -34,6 +38,29 @@
   min-width: 0;
   overflow-x: hidden;
   @add-mixin section-padding;
+
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    .chapter-title {
+      margin: 0;
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+  }
 
   .header {
     @add-mixin container;

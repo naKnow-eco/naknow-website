@@ -1,7 +1,10 @@
 <template>
   <section class="events" id="events">
     <div class="content">
-      <h2>{{ $t('home.events.title') }}</h2>
+      <div class="chapter">
+        <h2>{{ $t('home.events.title') }}</h2>
+        <svgo-ui-hatches filled class="hatches" />
+      </div>
 
       <div v-if="upcoming.length > 0" class="group">
         <h3>{{ $t('home.events.upcoming') }}</h3>
@@ -76,6 +79,27 @@ const formatDate = (date: string): string =>
 
   h2 {
     margin: 0;
+  }
+
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    h2 {
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
   }
 
   .group {

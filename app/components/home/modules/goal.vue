@@ -1,5 +1,9 @@
 <template>
   <section class="goal" id="outputs">
+    <div class="chapter">
+      <h2 class="chapter-title">{{ $t('header.links.outputs') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
+    </div>
     <div class="open">
       <h2>{{ $t("home.goal.title") }}</h2>
       <ui-container-box class="description-card" color="white" spacing="lg">
@@ -81,6 +85,29 @@
   gap: 2rem;
   @add-mixin section-padding;
 
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    .chapter-title {
+      margin: 0;
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+  }
+
   .open {
     position: relative;
     width: 100%;
@@ -90,6 +117,10 @@
     align-items: center;
     gap: 2rem;
     padding-left: 0;
+
+    h2 {
+      font-weight: 300;
+    }
 
     .description-card {
       align-self: flex-start;

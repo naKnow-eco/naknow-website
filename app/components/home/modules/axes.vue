@@ -1,5 +1,9 @@
 <template>
   <section class="axes">
+    <div class="chapter">
+      <h2 class="chapter-title">{{ $t('header.links.methods') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
+    </div>
     <h2>{{ $t('home.axes.title') }}</h2>
     <div class="tiles">
       <template v-for="(item, key) in items" :key="key">
@@ -35,7 +39,30 @@ const items = computed(() => $tm('home.axes.values') as string[]);
   gap: 4rem;
   @add-mixin section-padding;
 
-  h2 {
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    .chapter-title {
+      margin: 0;
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+  }
+
+  > h2 {
     align-self: flex-start;
   }
 

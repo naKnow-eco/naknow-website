@@ -1,9 +1,8 @@
 <template>
   <section class="projects" id="projects">
     <div class="header">
-      <ui-icon-lines />
       <h2>{{ $t('home.projects.title') }}</h2>
-      <ui-icon-lines />
+      <svgo-ui-hatches filled class="hatches" />
     </div>
 
     <div class="project project-first">
@@ -57,23 +56,29 @@
 
   .header {
     display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 1rem;
     width: 100%;
-    justify-content: stretch;
 
     h2 {
-      width: max(33%, 16rem);
+      width: auto;
       margin: 0;
+      align-self: center;
+      font-weight: 700;
       text-transform: uppercase;
       text-align: center;
       color: $blue-dark;
     }
 
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+
     .home-lines {
-      flex: 1;
-      height: 6rem;
-      color: $gold-light;
+      display: none;
     }
   }
 

@@ -1,11 +1,9 @@
 <template>
   <section class="scope">
     <div class="header">
-      <ui-icon-lines />
       <h1>{{ $t('home.scope.title') }}</h1>
-      <ui-icon-lines />
+      <svgo-ui-hatches filled class="hatches" />
     </div>
-    <svgo-home-scope-hr class="hr" filled />
     <div class="content">
       <h2>{{ $t('home.scope.knowledge.title') }}</h2>
       <p>{{ $t('home.scope.knowledge.description') }}</p>
@@ -36,28 +34,24 @@
 
   .header {
     display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 1rem;
     width: 100%;
-    justify-content: stretch;
 
     h1 {
       color: $blue-dark;
-      width: max(33%, 16rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      width: auto;
     }
 
-    .home-lines {
-      flex: 1;
-      height: 6rem;
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
       color: $blue-light;
     }
-  }
-
-  .hr {
-    margin-top: 2rem;
-    margin-bottom: 6rem;
-    width: 100%;
-    height: auto;
   }
 
   .content {

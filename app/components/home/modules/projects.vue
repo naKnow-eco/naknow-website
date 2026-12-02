@@ -34,9 +34,8 @@
     </div>
 
     <div class="bottom">
-      <svgo-home-bottom filled />
       <svgo-home-doted-line filled />
-      <ui-container-box color="white" class="france-2030" spacing="lg">
+      <ui-container-box color="white" class="france-2030" spacing="md">
         <svgo-naknow-full filled />
         <p>{{ $t('home.partners.france2030') }}</p>
         <svgo-home-partners-france-2030 filled />
@@ -173,31 +172,42 @@
     width: calc(100vw - 1rem);
     margin: 0 calc(-1 * $size-padding);
     position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 1.25rem 0;
 
     svg {
+      position: absolute;
+      top: 50%;
+      left: 0;
       width: 100%;
       height: auto;
+      transform: translateY(-50%);
     }
 
     .france-2030 {
-      position: absolute;
+      position: relative;
       display: flex;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      height: 10rem;
+      height: 4.5rem;
 
       &:deep(.inner-box) {
         display: flex;
-        gap: 1rem;
+        gap: 1.25rem;
         flex-direction: row;
         align-items: center;
       }
 
       svg {
-        height: 100%;
+        position: relative;
+        flex-shrink: 0;
+        height: 3rem;
         width: auto;
       };
+
+      p {
+        font-size: 0.8125rem;
+        max-width: 24rem;
+      }
     }
   }
 }

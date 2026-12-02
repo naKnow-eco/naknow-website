@@ -27,40 +27,6 @@ jobs:
           node-version: 20
           cache: 'pnpm'
 
-      # GitHub-hosted runners ship with Chrome; local `act` containers may not.
-      # Install Chromium/Chrome when missing, for both amd64 and arm64 hosts.
-      - name: Install Chrome
-        run: |
-          if command -v google-chrome >/dev/null 2>&1 \
-            || command -v chromium >/dev/null 2>&1 \
-            || command -v chromium-browser >/dev/null 2>&1; then
-            echo "Chrome already available"
-          else
-            if [ "$(id -u)" -eq 0 ]; then
-              SUDO=""
-            elif command -v sudo >/dev/null 2>&1; then
-              SUDO="sudo"
-            else
-              SUDO=""
-            fi
-
-            if [ "$(dpkg --print-architecture 2>/dev/null)" = "arm64" ]; then
-              $SUDO apt-get update
-              $SUDO apt-get install -y --no-install-recommends chromium
-            else
-              curl -fsSL https://dl.google.com/linux/linux_signing_key.pub \
-                | gpg --dearmor -o /tmp/google-chrome.gpg
-              $SUDO mv /tmp/google-chrome.gpg /usr/share/keyrings/google-chrome.gpg
-              echo "deb [arch=amd64 signed-by=/usr/share/keyrings/google-chrome.gpg] https://dl.google.com/linux/chrome/deb/ stable main" \
-                | $SUDO tee /etc/apt/sources.list.d/google-chrome.list >/dev/null
-              $SUDO apt-get update
-              $SUDO apt-get install -y --no-install-recommends google-chrome-stable
-            fi
-          fi
-
-          CHROME_BIN="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
-          echo "CHROME_PATH=${CHROME_BIN}" >> "$GITHUB_ENV"
-
       - name: Build website
         run: |
           pnpm i --frozen-lockfile
@@ -75,8 +41,7 @@ jobs:
         run: npx --yes @lhci/cli@0.16.1 autorun
 
       - name: Upload Lighthouse reports
-        # act has no artifact runtime token; artifacts only upload on GitHub.
-        if: always() && !env.ACT
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: lighthouse-reports

@@ -90,7 +90,11 @@
     width: 100%;
     max-width: 80rem;
 
-    @add-mixin media lt-WXGA {
+    @add-mixin media tablet {
+      grid-template-columns: 1fr;
+    }
+
+    @add-mixin media mobile {
       grid-template-columns: 1fr;
     }
 
@@ -140,23 +144,28 @@
 
       img {
         width: 100%;
-        max-width: 28rem;
+        max-width: 22rem;
         height: auto;
         border-radius: $radius-xl;
-        @add-mixin shadow;
       }
     }
   }
 
   .project-first {
     .visual {
-      @add-mixin media lt-WXGA { order: -1; }
+      @add-mixin media tablet { order: -1; }
+      @add-mixin media mobile { order: -1; }
     }
   }
 
   .project-second {
+    .visual img {
+      background-color: $gray-light;
+    }
+
     .visual {
-      @add-mixin media lt-WXGA { order: -1; }
+      @add-mixin media tablet { order: -1; }
+      @add-mixin media mobile { order: -1; }
     }
   }
 

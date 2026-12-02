@@ -13,9 +13,9 @@
 
     <home-modules-partners />
 
-    <home-modules-events />
-
     <home-modules-projects />
+
+    <home-modules-events />
 
     <home-modules-faq />
 

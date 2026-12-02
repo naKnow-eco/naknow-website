@@ -46,7 +46,10 @@
           </div>
         </ui-container-box>
       </div>
-      <svgo-home-goal-earth filled class="earth" />
+      <div class="earth-wrapper">
+        <ui-icon-lines class="earth-hatches" color="gold" :scale="0.28" />
+        <svgo-home-goal-earth filled class="earth" />
+      </div>
       <ui-icon-lines class="background" color="blue" />
     </div>
   </section>
@@ -185,11 +188,27 @@
       }
     }
 
-    .earth {
+    .earth-wrapper {
       align-self: flex-end;
+      position: relative;
       width: 30%;
-      height: auto;
       z-index: 2;
+
+      .earth {
+        position: relative;
+        width: 100%;
+        height: auto;
+        z-index: 1;
+      }
+
+      .earth-hatches {
+        position: absolute;
+        top: -3rem;
+        left: -3.5rem;
+        width: 10rem;
+        height: 12rem;
+        z-index: 0;
+      }
     }
 
     .background {

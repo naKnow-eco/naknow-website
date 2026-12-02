@@ -5,7 +5,7 @@
       <svgo-ui-hatches filled class="hatches" />
     </div>
     <div class="maps">
-      <svgo-home-axes-europe filled class="europe" />
+      <img src="/img/europe-map.svg" alt="Map of Europe" class="europe" />
       <nuxt-img src="/img/methods-schema.png" alt="LCA workflow diagram: literature research and existing models feeding parametric LCA models, refined by laboratory experiments" />
     </div>
     <h2>{{ $t('home.axes.title') }}</h2>
@@ -72,7 +72,6 @@ const items = computed(() => $tm('home.axes.values') as string[]);
     .europe {
       width: 32%;
       height: auto;
-      color: $blue-light;
       flex-shrink: 0;
     }
 

@@ -30,5 +30,21 @@
   @add-mixin media tablet {
 
   }
+
+  @media (prefers-reduced-motion: no-preference) {
+    & > * {
+      animation: card-in 400ms cubic-bezier(0.23, 1, 0.32, 1) both;
+
+      &:nth-child(2) { animation-delay: 60ms; }
+      &:nth-child(3) { animation-delay: 120ms; }
+    }
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
 }
 </style>

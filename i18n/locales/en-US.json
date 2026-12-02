@@ -16,11 +16,11 @@
                 "description": "Environmental considerations related to digital technologies are becoming increasingly central to industrial strategies, public action, and regulatory frameworks.\n\nLife Cycle Assessment (LCA), in particular, is widely used to evaluate environmental performance and to inform design choices, investment decisions, and policy orientations across the digital sector.\n\nTo be effective, LCA-based assessments rely on robust, transparent, and well-documented environmental knowledge.\n\nFor many fundamental digital components, however, this knowledge remains unevenly structured, difficult to access, or insufficiently harmonised across actors. This situation limits the comparability of results and weakens their consistent use in decision-making processes."
             },
             "details": {
-                "title": "Strengthening shared environmental knowledge on digital components is therefore essential to :",
+                "title": "Environmental knowledge is essential to :",
                 "values": [
-                    "Improve the robustness of LCA results",
-                    "Enable meaningful comparisons",
-                    "Support more consistent decisions across the digital value chain"
+                    "improve the robustness of LCA results",
+                    "enable meaningful comparisons",
+                    "support more consistent decisions"
                 ]
             }
         },

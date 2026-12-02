@@ -19,6 +19,9 @@
   width: 100%;
   gap: 6rem;
   padding: 0 4rem;
+  margin-top: -7.5rem;
+  position: relative;
+  z-index: 1;
 
   @add-mixin media mobile {
     padding-top: 3rem;

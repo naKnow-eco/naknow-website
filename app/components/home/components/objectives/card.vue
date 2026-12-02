@@ -1,10 +1,11 @@
 <template>
-  <ui-container-box class="objective" color="white" shadow-line="blue">
-    <h3 class="text">{{ text }}</h3>
+  <div class="objective">
     <div class="image">
       <component :is="`svgo-home-objectives-${name}`" alt="Card Image" />
     </div>
-  </ui-container-box>
+    <h3 class="text">{{ text }}</h3>
+    <svgo-ui-hatches filled class="hatches" />
+  </div>
 </template>
 
 <script setup lang="ts">
@@ -16,28 +17,35 @@ defineProps<{
 
 <style scoped lang="postcss">
 .objective {
-  display: flex;
-  position: relative;
-  flex-shrink: 1;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.875rem;
+  align-items: start;
+  align-content: start;
 
   .text {
-    width: 100%;
-    padding: 1rem 1rem 1rem 3rem;
+    margin: 0;
+    font-size: 0.8125rem;
     font-weight: 400;
+    color: $blue-dark;
+  }
+
+  .hatches {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: auto;
+    margin-top: 0.375rem;
+    color: $blue-light;
   }
 
   .image {
-    position: absolute;
-    top: 0;
-    left: 0;
-    transform: translate(-1rem, -1rem);
-    width: 4rem;
-    height: 4rem;
+    position: relative;
+    width: 3.25rem;
+    height: 3.25rem;
 
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0.5rem;
     z-index: 1;
     svg {
       color: $white-light;
@@ -66,10 +74,9 @@ defineProps<{
       height: 100%;
       background-color: $blue-light;
       border-radius: $radius-lg;
-      transform: translate(-0.5rem, -0.5rem);
+      transform: translate(-0.4rem, -0.4rem);
       z-index: -1;
     }
   }
-
 }
 </style>

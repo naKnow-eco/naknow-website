@@ -30,7 +30,8 @@
                 "science": "Produce openly accessible scientific knowledge on key digital components",
                 "public": "Deliver open environmental datasets suitable for reuse by public authorities and practitioners",
                 "simple": "Facilitate informed decision-making for non-expert and expert stakeholders alike"
-            }
+            },
+            "chapter": "Missions and objectives"
         },
         "goal": {
             "title": "What naKnow delivers.",

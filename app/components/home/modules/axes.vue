@@ -1,5 +1,5 @@
 <template>
-  <section class="axes">
+  <section class="axes" id="methods">
     <div class="chapter">
       <h2 class="chapter-title">{{ $t('header.links.methods') }}</h2>
       <svgo-ui-hatches filled class="hatches" />

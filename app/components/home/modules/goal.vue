@@ -47,27 +47,6 @@
         </ui-container-box>
       </div>
       <svgo-home-goal-earth filled class="earth" />
-      <div class="other-points">
-        <ui-container-box color="dark" class="tile" spacing="lg"  id="methods">
-          <h3>{{ $t("home.goal.other.review") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.modelling") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.analyses") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.documentation") }}</h3>
-        </ui-container-box>
-        <div class="arrows">
-          <svgo-home-goal-line-angle filled />
-          <svgo-home-goal-line-angle filled />
-        </div>
-      </div>
-      <ui-container-box class="conclusion" color="light" spacing="lg">
-        <h3>{{ $t("home.goal.conclusion") }}</h3>
-      </ui-container-box>
       <ui-icon-lines class="background" color="blue" />
     </div>
   </section>
@@ -211,77 +190,6 @@
       width: 30%;
       height: auto;
       z-index: 2;
-    }
-
-    .other-points {
-      position: relative;
-      align-self: flex-end;
-      margin-right: 8vw;
-      margin-bottom: 6rem;
-      width: clamp(62%, 42rem, 80%);
-      margin-top: calc(4rem - 2vw);
-
-      .tile {
-        position: absolute;
-        max-width: clamp(33%, 18rem, 40%);
-        z-index: 3;
-
-        &:nth-child(1) {
-          top: calc(4vw - 4.25rem);
-          left: 0;
-          transform: translate(-50%, -50%);
-        }
-        &:nth-child(2) {
-          top: calc(4vw - 4.25rem);
-          left: 50%;
-          transform: translate(-50%, -50%);
-        }
-        &:nth-child(3) {
-          bottom: calc(4vw - 4.25rem);
-          left: 12%;
-          transform: translate(0, 50%);
-        }
-        &:nth-child(4) {
-          bottom: calc(4vw - 4.25rem);
-          right: 0;
-          transform: translate(25%, 50%);
-        }
-
-        @add-mixin media tablet {
-          h3 {
-            font-size: 0.875rem;
-          }
-        }
-        @add-mixin media mobile {
-          h3 {
-            font-size: 0.75rem;
-          }
-        }
-      }
-    }
-
-    .arrows {
-      width: 100%;
-      z-index: -1;
-      svg {
-        position: absolute;
-        width: 100%;
-        height: auto;
-
-        &:nth-child(1) {
-          position: absolute;
-          transform: translateY(-100%);
-        }
-        &:nth-child(2) {
-          position: relative;
-          transform: rotate(180deg) scaleY(-1);
-        }
-      }
-    }
-
-    .conclusion {
-      width: clamp(33%, 28rem, 100%);
-      transform: translateX(calc(10vw - 12.5%));
     }
 
     .background {

@@ -5,10 +5,6 @@
       <svgo-naknow-small class="naknow-small" />
       <p class="description" v-html="$t('home.hero.description')" />
       <div class="links">
-        <a class="press-release" href="/NAKNOW_press_release.pdf" download>
-          Press release
-        </a>
-        <span class="separator">|</span>
         <div ref="dropdown" class="dropdown">
           <button
             class="press-release toggle"
@@ -33,6 +29,10 @@
             </ul>
           </transition>
         </div>
+        <span class="separator">|</span>
+        <a class="press-release" href="/NAKNOW_press_release.pdf" download>
+          Press release
+        </a>
       </div>
     </div>
     <svgo-home-hero-printed-circuit class="circuit" />

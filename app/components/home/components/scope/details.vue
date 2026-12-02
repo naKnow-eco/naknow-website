@@ -33,8 +33,8 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  padding-top: 12rem;
-  padding-bottom: 16rem;
+  padding-top: 4rem;
+  padding-bottom: 5rem;
 }
 
 .details {

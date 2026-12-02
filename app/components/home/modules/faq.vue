@@ -66,7 +66,7 @@
     max-width: 80rem;
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    gap: 1.5rem;
 
     .section {
       display: flex;

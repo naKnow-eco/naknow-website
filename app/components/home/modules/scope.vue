@@ -75,8 +75,8 @@
   .more {
     position: relative;
     display: flex;
-    padding-top: 2rem;
-    padding-bottom: 8rem;
+    padding-top: 1rem;
+    padding-bottom: 7rem;
     width: 100%;
     justify-content: center;
     align-items: center;

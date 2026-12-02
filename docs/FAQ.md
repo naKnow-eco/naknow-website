@@ -1,6 +1,6 @@
 # FAQ update guide
 
-The FAQ section lives on the home page, between **Partners** and **Contact**.
+The FAQ section lives on the home page, between **Events** and **Contact**.
 
 ## Source of truth
 
@@ -107,7 +107,7 @@ If you want to keep `scripts/faq-locize-import.json` as a reusable import templa
 
 # Events update guide
 
-The Events section lives on the home page, between **Partners** and **FAQ**. It lists links to LinkedIn posts for naKnow events and automatically splits them into **Upcoming** and **Past** based on each event's date.
+The Events section lives on the home page, between **Projects** and **FAQ**. It lists links to LinkedIn posts for naKnow events and automatically splits them into **Upcoming** and **Past** based on each event's date.
 
 ## Source of truth
 

@@ -16,7 +16,7 @@
       </template>
     </div>
     <div class="background">
-      <nuxt-img src="/img/lens-background.png" alt="Evie S | unsplash.com" />
+      <img src="/img/lens-background.webp" width="1600" height="2502" alt="Evie S | unsplash.com" loading="lazy" />
     </div>
   </section>
 </template>

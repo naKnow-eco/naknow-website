@@ -14,9 +14,9 @@
         </div>
       </ui-container-box>
       <div class="images">
-        <nuxt-img src="/img/manufacturing.jpg" alt="Ruan Richard Rodrigues | unsplash.com" />
-        <nuxt-img src="/img/circuit.jpg" alt="Anne Nygård | unsplash.com" />
-        <nuxt-img src="/img/environment.jpg" alt="Vitaliy Naumenko | unsplash.com" />
+        <img src="/img/manufacturing.webp" width="600" height="400" alt="Ruan Richard Rodrigues | unsplash.com" loading="lazy" />
+        <img src="/img/circuit.webp" width="600" height="400" alt="Anne Nygård | unsplash.com" loading="lazy" />
+        <img src="/img/environment.webp" width="400" height="591" alt="Vitaliy Naumenko | unsplash.com" loading="lazy" />
       </div>
     </div>
     <div class="content">

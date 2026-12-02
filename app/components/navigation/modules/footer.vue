@@ -3,7 +3,7 @@
     <div>
       <svgo-naknow-full filled class="naknow-logo" />
       <div class="social">
-        <nuxt-link to="https://www.linkedin.com/company/naknow-eco" target="_blank"><svgo-social-linkedin filled class="social-icon" /></nuxt-link>
+        <nuxt-link to="https://www.linkedin.com/company/naknow-eco" target="_blank" aria-label="LinkedIn"><svgo-social-linkedin filled class="social-icon" /></nuxt-link>
         <span> | </span>
         <nuxt-link to="mailto:contact@naknow.eco">contact@naknow.eco</nuxt-link>
       </div>
@@ -14,7 +14,7 @@
     <div>
       <nuxt-link to="#about">{{ $t('action.goToTop') }}</nuxt-link>
     </div>
-    <svgo-navigation-footer filled class="background" />
+    <img src="/img/footer-lines.webp" width="2560" height="398" alt="" loading="lazy" class="background" />
   </footer>
 </template>
 

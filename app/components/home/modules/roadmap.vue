@@ -12,7 +12,7 @@
       </div>
     </div>
     <div class="graph">
-      <nuxt-img src="/img/roadmap.png" alt="Roadmap Graph" />
+      <img src="/img/roadmap.webp" width="1400" height="798" alt="Roadmap Graph" loading="lazy" />
     </div>
     <div class="full">
       <svgo-home-roadmap-background filled class="background" />

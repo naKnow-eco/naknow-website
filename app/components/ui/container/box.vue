@@ -11,7 +11,7 @@
     ]">
       <slot />
     </div>
-    <ui-icon-lines v-if="shadowLine" :class="['shadow-line', shadowLine]" :scale="0.6" />
+    <ui-icon-lines v-if="shadowLine" :class="['shadow-line', shadowLine]" :color="shadowLine" :scale="0.6" />
   </div>
 </template>
 

@@ -41,6 +41,7 @@
     h2 {
       margin: 0;
       text-transform: none;
+      white-space: pre-wrap;
     }
 
     .objectives {

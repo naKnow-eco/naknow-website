@@ -135,6 +135,10 @@ const links = computed(() => NAV_LINKS.map((link) => ({
   .logo {
     height: 10rem;
     transform: translateY(2rem);
+    background-color: $white-light;
+    border-radius: $radius-lg;
+    padding: 1rem 1.5rem 1.5rem;
+    box-shadow: 18px 18px 30px 0 rgba(134, 170, 192, 0.3);
     z-index: 1;
   }
 

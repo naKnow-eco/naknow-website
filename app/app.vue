@@ -14,7 +14,24 @@
 <script setup lang="ts">
 const device = useDevice();
 
-const layout = computed(() => (device.isMobileOrTablet ? 'mobile' : 'default'));
+// Follow viewport width on the client so a narrow desktop window gets the
+// mobile layout (burger header) instead of a squeezed desktop header.
+// 1024px = the site's tablet breakpoint (styles/variables/media.ts).
+const width = ref(1280);
+let cleanup: (() => void) | undefined;
+
+onMounted(() => {
+  const update = () => {
+    width.value = window.innerWidth;
+  };
+  update();
+  window.addEventListener('resize', update);
+  cleanup = () => window.removeEventListener('resize', update);
+});
+
+onBeforeUnmount(() => cleanup?.());
+
+const layout = computed(() => (device.isMobileOrTablet || width.value <= 1024 ? 'mobile' : 'default'));
 
 const {
   t, locale,

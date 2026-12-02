@@ -25,6 +25,11 @@ withDefaults(defineProps<{
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  transition: transform 160ms cubic-bezier(0.175, 0.9, 0.3, 1.1);
+
+  &:active {
+    transform: scale(0.97);
+  }
 
   .nuxt-icon {
     width: 1rem;

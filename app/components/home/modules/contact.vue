@@ -125,6 +125,10 @@
           outline-color: $gold-light;
           scale: 1.05;
         }
+        &:active {
+          transform: scale(0.97);
+          transition-duration: 160ms;
+        }
       }
 
       :deep(.external-link) {
@@ -145,6 +149,10 @@
         &:focus {
           outline-color: $gold-light;
           scale: 1.05;
+        }
+        &:active {
+          transform: scale(0.97);
+          transition-duration: 160ms;
         }
       }
     }

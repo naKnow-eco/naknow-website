@@ -70,7 +70,7 @@
 
   .contact-card {
     width: 100%;
-    max-width: 80rem;
+    max-width: 40rem;
 
     :deep(.inner-box) {
       display: flex;
@@ -103,22 +103,21 @@
         align-items: center;
         gap: 0.75rem;
         padding: 0.5rem 1rem;
-        background-color: $blue-dark;
-        color: $white-light;
+        background-color: $white-light;
+        color: $blue-dark;
         border-radius: $radius-lg;
+        text-decoration: underline;
         @add-mixin shadow;
 
         @add-mixin transition-bounce 0.4s, 1.1;
         transition-property: all;
 
         .mail-icon {
-          width: 1.25rem;
-          height: auto;
+          display: none;
         }
 
         &:hover {
-          background-color: $blue-light;
-          color: $blue-dark;
+          background-color: $gold-light;
           scale: 1.05;
         }
         &:focus {

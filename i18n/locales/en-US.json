@@ -35,11 +35,11 @@
         "goal": {
             "title": "What naKnow delivers.",
             "open": {
-                "title": "An open online knowledge base documenting",
+                "title": "An open knowledge base documenting",
                 "values": [
                     "Manufacturing processes",
                     "Value chains",
-                    "And environmental assumptions for selected categories of digital components"
+                    "Environmental assumptions"
                 ]
             },
             "dataset": {
@@ -58,12 +58,13 @@
                 }
             },
             "models": {
+                "title": "For selected categories of digital components",
                 "values": [
-                    "Silicon wafers and derived components (CPU, GPU, RAM, SSD)",
+                    "Silicon wafers and Integrated Circuits (CPU, GPU, RAM, SSD)",
                     "Printed Circuit Boards (PCB)",
                     "Displays",
                     "Hard Disk Drives (HDD)",
-                    "Optical components, including receivers and lasers"
+                    "Optical components"
                 ]
             },
             "other": {

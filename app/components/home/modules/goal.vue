@@ -21,6 +21,7 @@
     </div>
     <div class="content">
       <ui-container-box class="models" color="white" spacing="lg">
+        <h3>{{ $t('home.goal.models.title') }}</h3>
         <ul>
           <li v-for="(item, key) in $tm('home.goal.models.values')" :key="key">
             {{ $rt(item) }}

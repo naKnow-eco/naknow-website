@@ -1,6 +1,6 @@
 <template>
   <header :class="['header-desktop', { open: opened }]">
-    <img class="logo" src="/naknow.svg" alt="naknow logo" />
+    <img class="logo" src="/naknow.svg" width="110" height="69" alt="naknow logo" />
     <transition-group tag="ul" name="link" class="links">
       <li v-for="link in links" :key="link.href" class="link">
         <navigation-components-page-link :to="link.href" :external="link.external">

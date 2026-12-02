@@ -16,7 +16,7 @@
       <div class="images">
         <nuxt-img src="/img/manufacturing.jpg" alt="Ruan Richard Rodrigues | unsplash.com" />
         <nuxt-img src="/img/circuit.jpg" alt="Anne Nygård | unsplash.com" />
-        <nuxt-img src="/img/environment.jpg" alt="Vitaliy Naumenko | unsplash.com" />
+        <nuxt-img src="/img/outputs-components.jpg" alt="Close-up of power transistors on a printed circuit board" />
       </div>
     </div>
     <div class="content">

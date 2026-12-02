@@ -4,23 +4,21 @@
       <h2 class="chapter-title">{{ $t('header.links.methods') }}</h2>
       <svgo-ui-hatches filled class="hatches" />
     </div>
+    <div class="maps">
+      <svgo-home-axes-europe filled class="europe" />
+      <nuxt-img src="/img/methods-schema.png" alt="LCA workflow diagram: literature research and existing models feeding parametric LCA models, refined by laboratory experiments" />
+    </div>
     <h2>{{ $t('home.axes.title') }}</h2>
     <div class="tiles">
       <template v-for="(item, key) in items" :key="key">
-        <ui-container-box
-          color="white"
-          spacing="md"
-          shadow-line="blue"
-        >
+        <div class="tile">
           <h3>{{ $rt(item) }}</h3>
-        </ui-container-box>
+          <svgo-ui-hatches filled class="hatches" />
+        </div>
         <template v-if="key < items.length - 1">
           <svgo-icon-compare-left-right class="arrows" filled />
         </template>
       </template>
-    </div>
-    <div class="background">
-      <nuxt-img src="/img/lens-background.png" alt="Evie S | unsplash.com" />
     </div>
   </section>
 </template>
@@ -62,6 +60,36 @@ const items = computed(() => $tm('home.axes.values') as string[]);
     }
   }
 
+  .maps {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    width: 100%;
+    @add-mixin container;
+
+    .europe {
+      width: 32%;
+      height: auto;
+      color: $blue-light;
+      flex-shrink: 0;
+    }
+
+    img {
+      width: 55%;
+      height: auto;
+    }
+
+    @add-mixin media tablet {
+      flex-direction: column;
+      align-items: center;
+
+      .europe { width: 45%; }
+      img { width: 80%; }
+    }
+  }
+
   > h2 {
     align-self: flex-start;
   }
@@ -71,44 +99,39 @@ const items = computed(() => $tm('home.axes.values') as string[]);
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 4rem;
+    gap: 3rem;
     padding-left: clamp(0.5rem, 3vw, 2rem);
     padding-right: clamp(0.5rem, 3vw, 2rem);
 
-    h3 {
-      text-transform: uppercase;
+    .tile {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      max-width: 20rem;
+
+      h3 {
+        margin: 0;
+        font-size: 1rem;
+        text-transform: uppercase;
+        color: $blue-dark;
+      }
+
+      .hatches {
+        width: clamp(9rem, 13vw, 13rem);
+        height: auto;
+        color: $blue-light;
+      }
     }
 
     .arrows {
       width: 2rem;
       height: 2rem;
+      flex-shrink: 0;
     }
 
     @add-mixin media tablet {
       flex-direction: column;
-      align-items: center;
-      .arrows { transform: rotate(90deg); }
-    }
-
-    @add-mixin media mobile {
-      flex-direction: column;
-      align-items: center;
-      .arrows { transform: rotate(90deg); }
-    }
-  }
-
-  .background {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    width: 100%;
-    height: auto;
-    z-index: -1;
-
-    img {
-      width: 100%;
-      height: auto;
-      transform: translate(30%, 45%);
+      gap: 2rem;
     }
   }
 }

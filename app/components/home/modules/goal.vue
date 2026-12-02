@@ -13,9 +13,6 @@
             {{ $rt(item) }}
           </li>
         </ul>
-        <div class="knowledge-link">
-          <ui-button-external-link translation="home.goal.dataset.knowledge" />
-        </div>
       </ui-container-box>
       <div class="images">
         <nuxt-img src="/img/manufacturing.jpg" alt="Ruan Richard Rodrigues | unsplash.com" />
@@ -31,9 +28,6 @@
             {{ $rt(item) }}
           </li>
         </ul>
-        <div class="dataset-link">
-          <ui-button-external-link translation="home.goal.dataset.environmental" />
-        </div>
       </ui-container-box>
       <div class="goal-points">
         <ui-container-box class="dataset" color="light" spacing="lg">
@@ -46,6 +40,10 @@
               {{ $rt(item) }}
             </li>
           </ul>
+          <div class="dataset-links">
+            <ui-button-external-link translation="home.goal.dataset.knowledge" />
+            <ui-button-external-link translation="home.goal.dataset.environmental" />
+          </div>
         </ui-container-box>
       </div>
       <svgo-home-goal-earth filled class="earth" />
@@ -125,10 +123,6 @@
     .description-card {
       align-self: flex-start;
       z-index: 1;
-
-      .knowledge-link {
-        margin-top: 1rem;
-      }
     }
 
     .images {
@@ -176,10 +170,6 @@
       li {
         list-style-position: outside;
       }
-
-      .dataset-link {
-        margin-top: 1rem;
-      }
     }
 
     .goal-points {
@@ -200,14 +190,18 @@
           color: $white-light;
         }
 
-        .links {
-          position: absolute;
-          bottom: -2rem;
-          left: 0rem;
+        .dataset-links {
           display: flex;
-          flex-direction: column;
-          gap: 1rem;
-          transform: translateY(100%);
+          flex-wrap: wrap;
+          gap: 0.75rem;
+          margin-top: 1.25rem;
+
+          :deep(.external-link) {
+            background-color: $gold-light;
+            color: $blue-dark;
+            font-size: 0.875rem;
+            padding: 0.5rem 0.75rem;
+          }
         }
       }
     }

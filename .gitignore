@@ -36,3 +36,6 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Lighthouse CI reports
+.lighthouseci/

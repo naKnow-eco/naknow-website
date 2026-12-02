@@ -1,24 +1,16 @@
 <template>
-  <client-only>
-    <nuxt-layout :name="layout" :key="layout">
-      <nuxt-page />
-    </nuxt-layout>
-    <template #fallback>
-      <nuxt-layout name="default" key="default">
-        <nuxt-page />
-      </nuxt-layout>
-    </template>
-  </client-only>
+  <nuxt-layout>
+    <nuxt-page />
+  </nuxt-layout>
 </template>
 
 <script setup lang="ts">
-const device = useDevice();
-
-const layout = computed(() => (device.isMobileOrTablet ? 'mobile' : 'default'));
-
 const {
   t, locale,
 } = useI18n();
+
+// Expose the active locale on <html> (accessibility + SEO).
+useHead(() => ({ htmlAttrs: { lang: locale.value } }));
 
 useSeoMeta({
   title: `naKnow | ${t('home.hero.title')}`,

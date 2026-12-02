@@ -16,7 +16,7 @@
         <p class="details">{{ $t('home.projects.project1.details') }}</p>
       </div>
       <div class="visual">
-        <nuxt-img src="/img/projects-five-fantastics.svg" alt="Illustration of the five core component families" />
+        <nuxt-img src="/img/projects-five-fantastics.png" alt="Illustration of the five core component families" />
       </div>
     </div>
 

@@ -16,6 +16,12 @@
       </li>
     </transition-group>
     <span
+      class="chevron"
+      @click="opened = !opened"
+    >
+      <svgo-navigation-header-chevron filled />
+    </span>
+    <span
       class="menu-icon"
       @click="opened = !opened"
     >
@@ -64,7 +70,10 @@ const links = computed(() => {
     justify-content: flex-end;
     align-items: center;
     gap: 1.5rem;
-    padding-right: 1.25rem;
+    margin-right: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    border: 1px dashed $blue-light;
+    border-radius: $radius-lg;
     transition: transform 0.5s ease;
     transform: translateX(1rem);
 
@@ -112,6 +121,20 @@ const links = computed(() => {
     }
   }
 
+  .chevron {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+    color: $blue-light;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
   .menu-icon {
     display: inline-flex;
     width: 2rem;
@@ -131,6 +154,10 @@ const links = computed(() => {
   .logo {
     height: 10rem;
     transform: translateY(2rem);
+    background-color: $white-light;
+    border-radius: $radius-lg;
+    padding: 1rem 1.5rem 1.5rem;
+    box-shadow: 18px 18px 30px 0 rgba(134, 170, 192, 0.3);
   }
 
   &.open {

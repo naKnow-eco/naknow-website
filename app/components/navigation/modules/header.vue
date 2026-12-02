@@ -52,13 +52,13 @@ const links = computed(() => {
 
 <style scoped lang="postcss">
 .header-desktop {
-  height: 5rem;
+  height: 3rem;
   background-color: $white-light;
   z-index: $z-header;
   position: sticky;
   top: 0;
   width: 100%;
-  padding: 1.5rem 3.5rem;
+  padding: 0 2rem;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -152,11 +152,11 @@ const links = computed(() => {
   }
 
   .logo {
-    height: 10rem;
-    transform: translateY(2rem);
+    height: 5.5rem;
+    transform: translateY(1.75rem);
     background-color: $white-light;
     border-radius: $radius-lg;
-    padding: 1rem 1.5rem 1.5rem;
+    padding: 0.625rem 1rem 1rem;
     box-shadow: 18px 18px 30px 0 rgba(134, 170, 192, 0.3);
   }
 

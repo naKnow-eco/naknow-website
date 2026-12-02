@@ -64,8 +64,8 @@ const links = computed(() => NAV_LINKS.map((link) => ({
 
   .menu {
     width: 100%;
-    height: 5rem;
-    padding: 1.5rem 3.5rem;
+    height: 3rem;
+    padding: 0 2rem;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -133,11 +133,11 @@ const links = computed(() => NAV_LINKS.map((link) => ({
   }
 
   .logo {
-    height: 10rem;
-    transform: translateY(2rem);
+    height: 5.5rem;
+    transform: translateY(1.75rem);
     background-color: $white-light;
     border-radius: $radius-lg;
-    padding: 1rem 1.5rem 1.5rem;
+    padding: 0.625rem 1rem 1rem;
     box-shadow: 18px 18px 30px 0 rgba(134, 170, 192, 0.3);
     z-index: 1;
   }

@@ -33,6 +33,16 @@
         <p class="details">{{ $t('home.projects.project2.details') }}</p>
       </div>
     </div>
+
+    <div class="bottom">
+      <svgo-home-bottom filled />
+      <svgo-home-doted-line filled />
+      <ui-container-box color="white" class="france-2030" spacing="lg">
+        <svgo-naknow-full filled />
+        <p>{{ $t('home.partners.france2030') }}</p>
+        <svgo-home-partners-france-2030 filled />
+      </ui-container-box>
+    </div>
   </section>
 </template>
 
@@ -142,6 +152,38 @@
   .project-second {
     .visual {
       @add-mixin media lt-WXGA { order: -1; }
+    }
+  }
+
+  .bottom {
+    width: calc(100vw - 1rem);
+    margin: 0 calc(-1 * $size-padding);
+    position: relative;
+
+    svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .france-2030 {
+      position: absolute;
+      display: flex;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: 10rem;
+
+      &:deep(.inner-box) {
+        display: flex;
+        gap: 1rem;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      svg {
+        height: 100%;
+        width: auto;
+      };
     }
   }
 }

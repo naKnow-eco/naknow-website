@@ -120,13 +120,14 @@
   .full {
     position: relative;
     display: flex;
-    width: 100vw;
+    width: calc(100% + 2 * $size-padding);
+    margin-inline: calc(-1 * $size-padding);
     z-index: 1;
 
     .background {
       position: absolute;
       bottom: 1px;
-      right: -6rem;
+      right: 0;
       height: auto;
       width: 50vw;
       z-index: -1;

@@ -24,9 +24,17 @@
   display: flex;
   flex-direction: column;
   color: $blue-dark;
+  overflow-x: clip;
 
   & > main {
     /* overflow-x: hidden; */
+  }
+
+  .header-slot-desktop,
+  .header-slot-mobile {
+    position: sticky;
+    top: 0;
+    z-index: $z-header;
   }
 }
 

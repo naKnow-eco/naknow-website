@@ -146,6 +146,10 @@
     gap: 2rem;
     padding-left: 0;
 
+    ul li {
+      list-style-position: outside;
+    }
+
     .models {
       position: absolute;
       right: max(calc(14vw - 6rem), 0rem);

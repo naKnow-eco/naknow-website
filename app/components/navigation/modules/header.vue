@@ -55,8 +55,7 @@ const links = computed(() => {
   height: 3rem;
   background-color: $white-light;
   z-index: $z-header;
-  position: sticky;
-  top: 0;
+  position: relative;
   width: 100%;
   padding: 0 2rem;
   display: flex;

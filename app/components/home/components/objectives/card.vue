@@ -25,8 +25,9 @@ defineProps<{
 
   .text {
     margin: 0;
-    font-size: 0.8125rem;
+    font-size: 0.9375rem;
     font-weight: 400;
+    line-height: 1.4;
     color: $blue-dark;
   }
 
@@ -40,8 +41,8 @@ defineProps<{
 
   .image {
     position: relative;
-    width: 3.25rem;
-    height: 3.25rem;
+    width: 4rem;
+    height: 4rem;
 
     display: flex;
     align-items: center;

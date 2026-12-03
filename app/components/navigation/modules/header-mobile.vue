@@ -58,8 +58,7 @@ const links = computed(() => NAV_LINKS.map((link) => ({
   flex-direction: column;
   width: 100%;
   z-index: $z-header;
-  position: sticky;
-  top: 0;
+  position: relative;
   background-color: $white-light;
 
   .menu {

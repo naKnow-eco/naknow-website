@@ -98,6 +98,10 @@
     gap: 2rem;
     padding-left: 0;
 
+    ul li {
+      list-style-position: outside;
+    }
+
     h2 {
       font-weight: 300;
     }
@@ -148,10 +152,6 @@
       top: clamp(-6rem, -6vw, -3rem);
       width: min(30rem, 90%);
       z-index: 3;
-
-      li {
-        list-style-position: outside;
-      }
     }
 
     .goal-points {

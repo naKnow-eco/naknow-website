@@ -57,8 +57,8 @@
 
   .body {
     display: grid;
-    grid-template-columns: minmax(20rem, 1fr) 1.2fr;
-    gap: 3rem;
+    grid-template-columns: minmax(20rem, 1.1fr) 1fr;
+    gap: 4rem;
     align-items: center;
     width: 100%;
     @add-mixin container;
@@ -111,10 +111,10 @@
 
     .background {
       position: absolute;
-      bottom: 0;
-      left: -3rem;
+      bottom: 2rem;
+      left: -1rem;
       height: auto;
-      width: clamp(22rem, 32vw, 36rem);
+      width: clamp(13rem, 20vw, 20rem);
       z-index: -1;
     }
   }

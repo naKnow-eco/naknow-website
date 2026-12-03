@@ -4,7 +4,7 @@
       <ui-container-box
         class="box-1"
         color="dark"
-        spacing="xl"
+        spacing="md"
       >
         <h3>{{ $t('home.scope.details.title') }}</h3>
       </ui-container-box>
@@ -14,7 +14,7 @@
         class="box-2"
         color="white"
         border="gold"
-        spacing="xl"
+        spacing="md"
         shadow-line="blue"
       >
         <ul>
@@ -39,7 +39,7 @@
 
 .details {
   position: relative;
-  width: clamp(16rem, 25vw, 22rem);
+  width: clamp(14rem, 19.5vw, 15.625rem);
   aspect-ratio: 1 / 1;
 
   img {
@@ -66,7 +66,7 @@
   }
 
   .box-1.box {
-    width: clamp(13rem, 16vw, 16rem);
+    width: clamp(11rem, 14vw, 14rem);
     position: absolute;
     top: 0;
     left: 0;
@@ -74,7 +74,7 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    transform: translate(-30%, -55%);
+    transform: translate(-25%, -40%);
     z-index: 1;
     container-type: inline-size;
 
@@ -90,23 +90,23 @@
 
   .box-2.box {
     position: absolute;
-    bottom: -5.5rem;
-    right: -12.5rem;
-    width: clamp(13rem, 16vw, 16rem);
+    bottom: -3rem;
+    right: -7.5rem;
+    width: clamp(12rem, 19.5vw, 15.625rem);
     display: flex;
     justify-content: center;
     align-items: center;
-    z-index: -1;
+    z-index: 1;
     container-type: inline-size;
 
     @add-mixin media tablet {
-      right: -4rem;
-      bottom: -4rem;
+      right: -3rem;
+      bottom: -2.5rem;
     }
 
     @add-mixin media mobile {
       right: 0;
-      bottom: -4rem;
+      bottom: -2.5rem;
     }
 
     ul {

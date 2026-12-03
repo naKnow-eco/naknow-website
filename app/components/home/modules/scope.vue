@@ -1,9 +1,9 @@
 <template>
   <section class="scope">
     <div class="header">
-      <ui-icon-lines />
+      <ui-icon-lines color="blue" />
       <h1>{{ $t('home.scope.title') }}</h1>
-      <ui-icon-lines />
+      <ui-icon-lines color="blue" />
     </div>
     <svgo-home-scope-hr class="hr" filled />
     <div class="content">
@@ -17,11 +17,11 @@
       <svgo-home-doted-line filled class="separator-bottom" />
     </div>
     <div class="equipments">
-      <svgo-home-scope-equipments-optical filled />
-      <svgo-home-scope-equipments-display filled />
-      <svgo-home-scope-equipments-pcb filled />
-      <svgo-home-scope-equipments-hdd filled />
-      <svgo-home-scope-equipments-wafer filled />
+      <img src="/img/equipment-optical.webp" width="320" height="424" alt="" loading="lazy" />
+      <img src="/img/equipment-display.webp" width="320" height="381" alt="" loading="lazy" />
+      <img src="/img/equipment-pcb.webp" width="320" height="241" alt="" loading="lazy" />
+      <img src="/img/equipment-hdd.webp" width="320" height="219" alt="" loading="lazy" />
+      <img src="/img/equipment-wafer.webp" width="320" height="375" alt="" loading="lazy" />
     </div>
   </section>
 </template>
@@ -129,10 +129,9 @@
     background-color: $blue-dark;
     border-radius: $radius-3xl;
 
-    svg {
+    img {
       width: max(4rem, 12%);
       height: auto;
-      color: $blue-light;
     }
   }
 }

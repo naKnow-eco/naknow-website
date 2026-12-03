@@ -9,7 +9,7 @@ export default {
   'blue-dark': '#0D3856',
   'blue-light': '#87ABC1',
 
-  'gold-dark': '#AF840C',
+  'gold-dark': '#8A6608',
   'gold-light': '#D1BD8F',
 
   'red-dark': '#8B0000',

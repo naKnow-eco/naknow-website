@@ -13,6 +13,31 @@ export default defineNuxtConfig({
     head: {
       link: [
         {
+          rel: 'preconnect',
+          href: 'https://c.s-microsoft.com',
+        },
+        {
+          rel: 'preload',
+          as: 'font',
+          type: 'font/woff2',
+          href: 'https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semilight/latest.woff2',
+          crossorigin: 'anonymous',
+        },
+        {
+          rel: 'preload',
+          as: 'font',
+          type: 'font/woff2',
+          href: 'https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/normal/latest.woff2',
+          crossorigin: 'anonymous',
+        },
+        {
+          rel: 'preload',
+          as: 'font',
+          type: 'font/woff2',
+          href: 'https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/bold/latest.woff2',
+          crossorigin: 'anonymous',
+        },
+        {
           rel: 'icon',
           type: 'image/svg+xml',
           href: '/small-light-naknow.svg',
@@ -65,6 +90,11 @@ export default defineNuxtConfig({
     tsConfig: {
       include: ['../types/*.d.ts', '../**/types/*.d.ts'],
     },
+  },
+
+  // Ship source maps so "valid-source-maps" passes and stack traces stay readable.
+  sourcemap: {
+    client: true,
   },
 
   css: [

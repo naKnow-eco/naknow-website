@@ -1,8 +1,15 @@
 <template>
   <div class="home-lines">
-    <svgo-home-lines :class="`background-lines ${color}`" filled :style="{
-      scale
-    }" />
+    <img
+      :src="`/img/lines-${color}.svg`"
+      class="background-lines"
+      width="2763"
+      height="3317"
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+      :style="{ scale }"
+    />
   </div>
 </template>
 
@@ -20,13 +27,11 @@ withDefaults(defineProps<{
 .home-lines {
   overflow: hidden;
 
-  svg {
+  img {
+    display: block;
     height: 3317px;
     width: 2763px;
     transform-origin: top left;
-
-    &.gold { color: $gold-light; }
-    &.blue { color: $blue-light; }
   }
 }
 </style>

@@ -1,7 +1,7 @@
 <template>
   <div class="card-wrapper">
     <div class="foreground card">
-      <h3>{{ text }}</h3>
+      <h2>{{ text }}</h2>
     </div>
     <div class="middleground card">
       <component :is="`svgo-home-cards-${name}`" alt="Card Image" />
@@ -40,7 +40,7 @@ defineProps<{
       z-index: -1;
     }
 
-    h3 {
+    h2 {
       color: $blue-dark;
     }
 
@@ -66,7 +66,13 @@ defineProps<{
     }
   }
 
-  &:hover, .layout.mobile & {
+  &:hover {
+    .background { transform: translate(-1rem, -1rem); }
+    .middleground { transform: translate(2rem, 2rem); }
+    .foreground { transform: translate(4rem, -3rem); }
+  }
+
+  @add-mixin media mobile-tablet {
     .background { transform: translate(-1rem, -1rem); }
     .middleground { transform: translate(2rem, 2rem); }
     .foreground { transform: translate(4rem, -3rem); }

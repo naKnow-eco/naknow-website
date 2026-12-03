@@ -1,0 +1,49 @@
+name: Lighthouse CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm'
+
+      - name: Build website
+        run: |
+          pnpm i --frozen-lockfile
+          pnpm generate
+
+      # Error/fallback pages are audited by LHCI's static collection and would
+      # skew the scores; the real routes are "/" and "/en".
+      - name: Drop generated fallback pages
+        run: rm -f .output/public/404.html .output/public/200.html
+
+      - name: Run Lighthouse CI
+        run: npx --yes @lhci/cli@0.16.1 autorun
+
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci/
+          include-hidden-files: true

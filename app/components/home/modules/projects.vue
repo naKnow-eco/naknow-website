@@ -16,13 +16,13 @@
         <p class="details">{{ $t('home.projects.project1.details') }}</p>
       </div>
       <div class="visual">
-        <nuxt-img src="/img/projects-five-fantastics.svg" alt="Illustration of the five core component families" />
+        <nuxt-img src="/img/projects-five-fantastics.webp" width="1024" height="1024" alt="Illustration of the five core component families" loading="lazy" />
       </div>
     </div>
 
     <div class="project project-second">
       <div class="visual">
-        <nuxt-img src="/img/projects-data-gap.svg" alt="Periodic table illustration highlighting a data gap for critical elements" />
+        <img src="/img/projects-data-gap.svg" width="400" height="240" alt="Periodic table illustration highlighting a data gap for critical elements" loading="lazy" />
       </div>
       <div class="text">
         <div class="project-heading">

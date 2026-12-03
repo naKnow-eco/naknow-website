@@ -1,7 +1,7 @@
 <template>
   <header :class="['header-mobile', { open: opened }]">
     <div class="menu">
-      <img class="logo" src="/naknow.svg" alt="naknow logo" />
+      <img class="logo" src="/naknow.svg" width="298.09" height="214.47" alt="naknow logo" />
       <span
         class="menu-icon"
         @click="opened = !opened"

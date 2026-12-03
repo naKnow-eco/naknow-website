@@ -5,14 +5,15 @@
       <svgo-naknow-small class="naknow-small" />
       <p class="description" v-html="$t('home.hero.description')" />
       <div class="links">
-        <a class="press-release" href="/NAKNOW_press_release.pdf" download>
+        <ui-link-text-link tag="a" href="/NAKNOW_press_release.pdf" download>
           Press release
-        </a>
+        </ui-link-text-link>
         <span class="separator">|</span>
         <div ref="dropdown" class="dropdown">
-          <button
-            class="press-release toggle"
+          <ui-link-text-link
+            tag="button"
             type="button"
+            class="toggle"
             aria-haspopup="true"
             :aria-expanded="documentsOpen"
             aria-controls="association-documents"
@@ -20,7 +21,8 @@
           >
             <span class="label">naKnow Association</span>
             <span class="caret" :class="{ open: documentsOpen }" aria-hidden="true" />
-          </button>          <transition name="dropdown">
+          </ui-link-text-link>
+          <transition name="dropdown">
             <ul
               v-show="documentsOpen"
               id="association-documents"
@@ -132,21 +134,6 @@ onBeforeUnmount(() => {
 
     .separator {
       color: $gold-dark;
-    }
-
-    .press-release {
-      color: $gold-dark;
-      font-weight: 600;
-      text-decoration: underline;
-      transition: transform 160ms cubic-bezier(0.175, 0.9, 0.3, 1.1), color 0.2s ease;
-
-      &:hover {
-        color: $white-light;
-      }
-
-      &:active {
-        transform: scale(0.97);
-      }
     }
 
     .dropdown {

@@ -39,9 +39,8 @@
 
 .details {
   position: relative;
-  width: clamp(16rem, 25vw, 26rem);
+  width: clamp(16rem, 25vw, 22rem);
   aspect-ratio: 1 / 1;
-  transform: translateX(22%);
 
   img {
     position: absolute;
@@ -67,22 +66,23 @@
   }
 
   .box-1.box {
-    width: clamp(16rem, 33vw, 26rem);
+    width: clamp(13rem, 16vw, 16rem);
     position: absolute;
-    top: 2vw;
-    left: 3vw;
+    top: 0;
+    left: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    transform: translate(-67.5%, -75%);
+    transform: translate(-30%, -55%);
     z-index: 1;
     container-type: inline-size;
 
     h4 {
+      font-size: 0.8125rem;
       text-transform: uppercase;
       color: $white-light;
-      line-height: 1.3;
+      line-height: 1.35;
       text-align: end;
       margin: 0;
     }
@@ -90,20 +90,33 @@
 
   .box-2.box {
     position: absolute;
-    bottom: 0;
-    right: 0;
-    width: clamp(16rem, 33vw, 26rem);
+    bottom: -5.5rem;
+    right: -12.5rem;
+    width: clamp(13rem, 16vw, 16rem);
     display: flex;
     justify-content: center;
     align-items: center;
-    transform: translate(90%, 50%);
     z-index: -1;
     container-type: inline-size;
+
+    @add-mixin media tablet {
+      right: -4rem;
+      bottom: -4rem;
+    }
+
+    @add-mixin media mobile {
+      right: 0;
+      bottom: -4rem;
+    }
 
     ul {
       list-style-position: inside;
       padding: 0;
       margin: 0;
+
+      li {
+        font-size: 0.8125rem;
+      }
     }
   }
 

@@ -4,15 +4,15 @@
       <h1>{{ $t('home.scope.title') }}</h1>
       <svgo-ui-hatches filled class="hatches" />
     </div>
-    <div class="content">
-      <h2>{{ $t('home.scope.knowledge.title') }}</h2>
-      <p>{{ $t('home.scope.knowledge.description') }}</p>
-    </div>
-    <div class="more">
-      <home-components-scope-details />
-      <svgo-home-scope-background filled class="background" />
-      <svgo-home-bottom filled class="background-bottom" />
-      <svgo-home-doted-line filled class="separator-bottom" />
+    <div class="body">
+      <div class="content">
+        <h2>{{ $t('home.scope.knowledge.title') }}</h2>
+        <p>{{ $t('home.scope.knowledge.description') }}</p>
+      </div>
+      <div class="more">
+        <home-components-scope-details />
+        <svgo-home-scope-background filled class="background" />
+      </div>
     </div>
     <div class="equipments">
       <svgo-home-scope-equipments-optical filled />
@@ -20,6 +20,8 @@
       <svgo-home-scope-equipments-pcb filled />
       <svgo-home-scope-equipments-hdd filled />
       <svgo-home-scope-equipments-wafer filled />
+      <svgo-home-bottom filled class="background-bottom" />
+      <svgo-home-doted-line filled class="separator-bottom" />
     </div>
   </section>
 </template>
@@ -54,13 +56,29 @@
     }
   }
 
+  .body {
+    display: grid;
+    grid-template-columns: minmax(20rem, 1fr) 1.2fr;
+    gap: 3rem;
+    align-items: center;
+    width: 100%;
+    @add-mixin container;
+
+    @add-mixin media tablet {
+      grid-template-columns: 1fr;
+    }
+
+    @add-mixin media mobile {
+      grid-template-columns: 1fr;
+    }
+  }
+
   .content {
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    align-self: flex-start;
+    align-self: center;
     color: $blue-dark;
-    @add-mixin container;
 
     h2 {
       font-size: $text-2xl;
@@ -75,19 +93,49 @@
   .more {
     position: relative;
     display: flex;
-    padding-top: 1rem;
-    padding-bottom: 7rem;
     width: 100%;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
+    padding-right: 8rem;
+    padding-bottom: 4rem;
+
+    @add-mixin media tablet {
+      padding-right: 3rem;
+      justify-content: center;
+    }
+
+    @add-mixin media mobile {
+      padding-right: 0;
+      justify-content: center;
+    }
 
     .background {
       position: absolute;
       bottom: 0;
-      left: -6rem;
+      left: -3rem;
       height: auto;
-      width: clamp(32rem, 50vw, 52rem);
+      width: clamp(22rem, 32vw, 36rem);
       z-index: -1;
+    }
+  }
+
+  .equipments {
+    display: flex;
+    padding: 1.5rem;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    width: clamp(65%, 52rem, 100%);
+    gap: 1rem;
+    background-color: $blue-dark;
+    border-radius: $radius-3xl;
+    position: relative;
+    z-index: 1;
+
+    svg {
+      width: max(4rem, 12%);
+      height: auto;
+      color: $blue-light;
     }
 
     .background-bottom {
@@ -108,25 +156,6 @@
       height: auto;
       width: 100vw;
       z-index: -1;
-    }
-  }
-
-  .equipments {
-    display: flex;
-    padding: 1.5rem;
-    justify-content: space-around;
-    align-items: center;
-    flex-wrap: wrap;
-    width: clamp(65%, 52rem, 100%);
-    transform: translateY(-60%);
-    gap: 1rem;
-    background-color: $blue-dark;
-    border-radius: $radius-3xl;
-
-    svg {
-      width: max(4rem, 12%);
-      height: auto;
-      color: $blue-light;
     }
   }
 }

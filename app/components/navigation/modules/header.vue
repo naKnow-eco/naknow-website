@@ -63,16 +63,20 @@ const links = computed(() => {
     gap: 1.5rem;
     margin-left: auto;
     margin-right: 1.25rem;
-    padding: 0.75rem 1.5rem;
+    padding: 0.5rem 1rem;
     border: 1px dashed $blue-light;
     border-radius: $radius-lg;
-    transition: transform 0.5s ease;
+    transition:
+      transform 0.5s ease,
+      padding 0.3s ease 0.2s,
+      border-width 0.3s ease 0.2s;
     transform: translateX(1rem);
 
-    /* collapsed menu: no links left inside — drop the empty dashed box */
+    /* collapsed menu: no links left inside — the dashed box shrinks away
+       in sync with the links' leave animation (which ends at 0.5s) */
     &:empty {
-      padding: 0;
-      border: none;
+      padding: 0 0.5rem;
+      border-width: 0;
       margin: 0 0.5rem 0 auto;
     }
 

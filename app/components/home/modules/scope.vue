@@ -14,13 +14,15 @@
         <svgo-home-scope-background filled class="background" />
       </div>
     </div>
-    <div class="equipments">
-      <img src="/img/equipment-optical.webp" width="320" height="424" alt="" loading="lazy" />
-      <img src="/img/equipment-display.webp" width="320" height="381" alt="" loading="lazy" />
-      <img src="/img/equipment-pcb.webp" width="320" height="241" alt="" loading="lazy" />
-      <img src="/img/equipment-hdd.webp" width="320" height="219" alt="" loading="lazy" />
-      <img src="/img/equipment-wafer.webp" width="320" height="375" alt="" loading="lazy" />
+    <div class="equipments-row">
       <svgo-home-doted-line filled class="separator-bottom" />
+      <div class="equipments">
+        <img src="/img/equipment-optical.webp" width="320" height="424" alt="" loading="lazy" />
+        <img src="/img/equipment-display.webp" width="320" height="381" alt="" loading="lazy" />
+        <img src="/img/equipment-pcb.webp" width="320" height="241" alt="" loading="lazy" />
+        <img src="/img/equipment-hdd.webp" width="320" height="219" alt="" loading="lazy" />
+        <img src="/img/equipment-wafer.webp" width="320" height="375" alt="" loading="lazy" />
+      </div>
     </div>
   </section>
 </template>
@@ -119,6 +121,22 @@
     }
   }
 
+  .equipments-row {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    .separator-bottom {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      height: auto;
+      width: 100vw;
+    }
+  }
+
   .equipments {
     display: flex;
     padding: 1.25rem 2rem;
@@ -141,26 +159,6 @@
     img {
       height: clamp(2rem, 3.2vw, 3rem);
       width: auto;
-    }
-
-    .background-bottom {
-      position: absolute;
-      bottom: -1px;
-      left: 50%;
-      transform: translateX(-50%);
-      height: auto;
-      width: 100vw;
-      z-index: -1;
-    }
-
-    .separator-bottom {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      height: auto;
-      width: 100vw;
-      z-index: -1;
     }
   }
 }

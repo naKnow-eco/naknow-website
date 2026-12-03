@@ -41,8 +41,8 @@
             </li>
           </ul>
           <div class="dataset-links">
-            <ui-button-external-link translation="home.goal.dataset.knowledge" />
-            <ui-button-external-link translation="home.goal.dataset.environmental" />
+            <ui-button-external-link translation="home.goal.dataset.knowledge" variant="gold" />
+            <ui-button-external-link translation="home.goal.dataset.environmental" variant="gold" />
           </div>
         </ui-container-box>
       </div>
@@ -177,13 +177,6 @@
           flex-wrap: wrap;
           gap: 0.75rem;
           margin-top: 1.25rem;
-
-          :deep(.external-link) {
-            background-color: $gold-light;
-            color: $blue-dark;
-            font-size: 0.875rem;
-            padding: 0.5rem 0.75rem;
-          }
         }
       }
     }

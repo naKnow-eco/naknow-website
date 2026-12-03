@@ -46,7 +46,7 @@ const links = computed(() => {
 
 <style scoped lang="postcss">
 .header-desktop {
-  height: 3.25rem;
+  height: 4rem;
   background-color: $white-light;
   z-index: $z-header;
   position: relative;

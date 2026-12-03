@@ -96,6 +96,7 @@
     width: 100%;
     justify-content: flex-end;
     align-items: center;
+    padding-top: 6rem;
     padding-right: 8rem;
     padding-bottom: 4rem;
 

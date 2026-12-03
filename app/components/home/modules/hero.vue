@@ -93,7 +93,7 @@ onBeforeUnmount(() => {
     width: clamp(28rem, 75%, 60rem);
     padding: 6rem;
     gap: 2rem;
-    z-index: 1;
+    z-index: 2;
 
     @add-mixin media tablet {
       padding: 4rem;
@@ -108,6 +108,7 @@ onBeforeUnmount(() => {
 
     .title {
       color: $white-light;
+      font-size: $text-3xl;
       text-align: start;
       text-transform: uppercase;
     }
@@ -120,6 +121,8 @@ onBeforeUnmount(() => {
       display: flex;
       align-items: center;
       gap: 0.75rem;
+      position: relative;
+      z-index: 2;
     }
 
     .separator {

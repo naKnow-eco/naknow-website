@@ -98,6 +98,10 @@
       gap: 1.5rem;
       margin-top: 1rem;
 
+      @add-mixin media mobile {
+        justify-content: center;
+      }
+
       .mail {
         display: inline-flex;
         align-items: center;

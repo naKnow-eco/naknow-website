@@ -41,6 +41,7 @@ defineProps<{
     }
 
     h2 {
+      font-size: 0.9375rem;
       color: $blue-dark;
     }
 
@@ -66,16 +67,14 @@ defineProps<{
     }
   }
 
-  &:hover {
-    .background { transform: translate(-1rem, -1rem); }
-    .middleground { transform: translate(2rem, 2rem); }
-    .foreground { transform: translate(4rem, -3rem); }
-  }
+  .background { transform: none; }
+  .middleground { transform: none; }
+  .foreground { transform: translate(4rem, -3rem); }
 
-  @add-mixin media mobile-tablet {
-    .background { transform: translate(-1rem, -1rem); }
-    .middleground { transform: translate(2rem, 2rem); }
-    .foreground { transform: translate(4rem, -3rem); }
+  &:hover {
+    .background { transform: translate(-1.5rem, -1.5rem); }
+    .middleground { transform: translate(3rem, 3rem); }
+    .foreground { transform: translate(5.5rem, -4.5rem); }
   }
 }
 </style>

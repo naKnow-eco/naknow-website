@@ -141,7 +141,7 @@ const formatDate = (date: string): string =>
 
     time {
       font-size: 0.875rem;
-      color: $blue-light;
+      color: $blue-dark;
       font-weight: 500;
     }
   }

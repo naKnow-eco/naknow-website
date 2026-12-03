@@ -1,6 +1,7 @@
 export default {
   'media-mobile': '(max-width: 640px)',
   'media-tablet': '(min-width: 641px) and (max-width: 1024px)',
+  'media-mobile-tablet': '(max-width: 1024px)',
   'media-desktop': '(min-width: 1025px)',
 
   'media-gt-QVGA': '(min-width: 320px)',

@@ -5,7 +5,7 @@
     target="_blank"
     rel="noopener noreferrer"
   >
-    <nuxt-img :src="value.logo" :alt="value.name" />
+    <nuxt-img :src="value.logo" :width="value.logoWidth" :height="value.logoHeight" :alt="value.name" loading="lazy" />
     <p>{{ value.name }}</p>
   </nuxt-link>
 </template>

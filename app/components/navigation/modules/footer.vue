@@ -9,7 +9,7 @@
     <div>
       <nuxt-link to="#about">{{ $t('action.goToTop') }}</nuxt-link>
     </div>
-    <svgo-navigation-footer filled class="background" />
+    <img src="/img/footer-lines.webp" width="2560" height="398" alt="" loading="lazy" class="background" />
   </footer>
 </template>
 

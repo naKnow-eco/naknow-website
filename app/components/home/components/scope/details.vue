@@ -6,9 +6,9 @@
         color="dark"
         spacing="xl"
       >
-        <h4>{{ $t('home.scope.details.title') }}</h4>
+        <h3>{{ $t('home.scope.details.title') }}</h3>
       </ui-container-box>
-      <nuxt-img src="/img/hand.png" alt="Niek Doup | unsplash.com" />
+      <img src="/img/hand.webp" width="342" height="401" alt="Niek Doup | unsplash.com" loading="lazy" />
       <div class="background" />
       <ui-container-box
         class="box-2"
@@ -78,7 +78,7 @@
     z-index: 1;
     container-type: inline-size;
 
-    h4 {
+    h3 {
       font-size: 0.8125rem;
       text-transform: uppercase;
       color: $white-light;

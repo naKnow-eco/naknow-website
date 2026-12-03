@@ -15,9 +15,9 @@
         </ul>
       </ui-container-box>
       <div class="images">
-        <nuxt-img src="/img/manufacturing.jpg" alt="Ruan Richard Rodrigues | unsplash.com" />
-        <nuxt-img src="/img/circuit.jpg" alt="Anne Nygård | unsplash.com" />
-        <nuxt-img src="/img/outputs-components.jpg" alt="Close-up of power transistors on a printed circuit board" />
+        <img src="/img/manufacturing.webp" width="600" height="400" alt="Ruan Richard Rodrigues | unsplash.com" loading="lazy" />
+        <img src="/img/circuit.webp" width="600" height="400" alt="Anne Nygård | unsplash.com" loading="lazy" />
+        <img src="/img/outputs-components.jpg" width="1920" height="1920" alt="Close-up of power transistors on a printed circuit board" loading="lazy" />
       </div>
     </div>
     <div class="content">

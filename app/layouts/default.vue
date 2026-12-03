@@ -1,8 +1,15 @@
 <template>
-  <div class="layout" data-allow-mismatch="class">
-    <navigation-modules-header>
-      <slot name="header" />
-    </navigation-modules-header>
+  <div class="layout">
+    <div class="header-slot-desktop">
+      <navigation-modules-header>
+        <slot name="header" />
+      </navigation-modules-header>
+    </div>
+    <div class="header-slot-mobile">
+      <navigation-modules-header-mobile>
+        <slot name="header" />
+      </navigation-modules-header-mobile>
+    </div>
     <main>
       <slot />
     </main>
@@ -20,6 +27,20 @@
 
   & > main {
     /* overflow-x: hidden; */
+  }
+}
+
+.header-slot-mobile {
+  display: none;
+}
+
+@add-mixin media mobile-tablet {
+  .header-slot-desktop {
+    display: none;
+  }
+
+  .header-slot-mobile {
+    display: block;
   }
 }
 </style>

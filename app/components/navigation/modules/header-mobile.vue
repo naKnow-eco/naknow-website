@@ -138,7 +138,7 @@ const links = computed(() => NAV_LINKS.map((link) => ({
     background-color: $white-light;
     border-radius: $radius-lg;
     padding: 0.625rem 1rem 1rem;
-    box-shadow: 18px 18px 30px 0 rgba(134, 170, 192, 0.3);
+    box-shadow: 1.125rem 1.125rem 1.875rem 0 rgba(134, 170, 192, 0.3);
     z-index: 1;
   }
 

@@ -101,6 +101,12 @@
     padding-right: 8rem;
     padding-bottom: 4rem;
 
+    @add-mixin media mobile-tablet {
+      justify-content: center;
+      padding-right: 0;
+      padding-bottom: 5rem;
+    }
+
     @add-mixin media tablet {
       padding-right: 3rem;
       justify-content: center;

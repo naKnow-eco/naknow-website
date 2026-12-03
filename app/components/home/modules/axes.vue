@@ -130,7 +130,18 @@ const items = computed(() => $tm('home.axes.values') as string[]);
 
     @add-mixin media tablet {
       flex-direction: column;
-      gap: 2rem;
+      gap: 1.5rem;
+      align-items: flex-start;
+
+      .arrows { transform: rotate(90deg); }
+    }
+
+    @add-mixin media mobile {
+      flex-direction: column;
+      gap: 1.5rem;
+      align-items: flex-start;
+
+      .arrows { transform: rotate(90deg); }
     }
   }
 }

@@ -75,7 +75,7 @@
     align-items: center;
     text-align: center;
     transform: translate(-25%, -40%);
-    z-index: 1;
+    z-index: 2;
     container-type: inline-size;
 
     h3 {
@@ -100,13 +100,15 @@
     container-type: inline-size;
 
     @add-mixin media tablet {
-      right: -3rem;
-      bottom: -2.5rem;
+      right: -2rem;
+      bottom: -2rem;
+      width: 55%;
     }
 
     @add-mixin media mobile {
-      right: 0;
-      bottom: -2.5rem;
+      right: -0.5rem;
+      bottom: -2rem;
+      width: 60%;
     }
 
     ul {

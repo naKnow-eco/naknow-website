@@ -122,6 +122,13 @@
       gap: clamp(1rem, 2vw, 2rem);
       margin-bottom: clamp(-6rem, -6vw, -3rem);
 
+      @add-mixin media mobile-tablet {
+        top: 0;
+        margin-bottom: 2rem;
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+      }
+
       @add-mixin media lt-SVGA {
         z-index: 1;
       }
@@ -156,6 +163,14 @@
       top: clamp(-6rem, -6vw, -3rem);
       width: min(30rem, 90%);
       z-index: 3;
+
+      @add-mixin media mobile-tablet {
+        position: relative;
+        right: 0;
+        top: 0;
+        width: 90%;
+        margin: 0 auto 2rem;
+      }
     }
 
     .goal-points {
@@ -164,6 +179,10 @@
       flex-direction: column;
       position: relative;
       height: calc(56rem - 52vw);
+
+      @add-mixin media mobile-tablet {
+        height: auto;
+      }
 
       .dataset {
         position: absolute;

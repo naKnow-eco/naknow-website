@@ -30,7 +30,6 @@ import { NAV_LINKS } from '@/domains/navigation';
 const opened = ref(true);
 
 const links = computed(() => {
-  if (!opened.value) return [];
   return NAV_LINKS.map((link) => ({
     ...link,
     name: $t(link.name),
@@ -67,18 +66,19 @@ const links = computed(() => {
     border: 1px dashed $blue-light;
     border-radius: $radius-lg;
     transition:
+      opacity 0.3s ease,
       transform 0.5s ease,
-      padding 0.3s ease 0.2s,
-      border-width 0.3s ease 0.2s;
+      visibility 0.3s ease;
     transform: translateX(1rem);
+  }
 
-    /* collapsed menu: no links left inside — the dashed box shrinks away
-       in sync with the links' leave animation (which ends at 0.5s) */
-    &:empty {
-      padding: 0 0.5rem;
-      border-width: 0;
-      margin: 0 0.5rem 0 auto;
-    }
+  /* collapsed: the whole dashed box fades and slides out as one */
+  &.header-desktop:not(.open) .links {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(3rem);
+  }
 
     .link {
       list-style: none;
@@ -122,10 +122,8 @@ const links = computed(() => {
         }
       }
     }
-  }
 
-
-  .menu-icon {
+    .menu-icon {
     display: inline-flex;
     width: 2rem;
     height: 2rem;

@@ -71,6 +71,14 @@ defineProps<{
   .middleground { transform: none; }
   .foreground { transform: translate(4rem, -3rem); }
 
+  /* invisible hit area covering the exploded spread, so hovering the lifted
+     white card also triggers the explode */
+  &::after {
+    content: '';
+    position: absolute;
+    inset: -5rem -6rem -3.5rem -2rem;
+  }
+
   &:hover {
     .background { transform: translate(-1.5rem, -1.5rem); }
     .middleground { transform: translate(3rem, 3rem); }

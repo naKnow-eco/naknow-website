@@ -94,6 +94,11 @@ onBeforeUnmount(() => {
     padding: 6rem;
     gap: 2rem;
     z-index: 2;
+    pointer-events: none;
+
+    .links {
+      pointer-events: auto;
+    }
 
     @add-mixin media tablet {
       padding: 4rem;

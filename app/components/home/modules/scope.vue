@@ -20,7 +20,6 @@
       <img src="/img/equipment-pcb.webp" width="320" height="241" alt="" loading="lazy" />
       <img src="/img/equipment-hdd.webp" width="320" height="219" alt="" loading="lazy" />
       <img src="/img/equipment-wafer.webp" width="320" height="375" alt="" loading="lazy" />
-      <svgo-home-bottom filled class="background-bottom" />
       <svgo-home-doted-line filled class="separator-bottom" />
     </div>
   </section>
@@ -122,11 +121,11 @@
 
   .equipments {
     display: flex;
-    padding: 1.5rem;
+    padding: 1.25rem 2rem;
     justify-content: space-around;
     align-items: center;
     flex-wrap: wrap;
-    width: clamp(65%, 52rem, 100%);
+    width: clamp(20rem, 42vw, 33rem);
     gap: 1rem;
     background-color: $blue-dark;
     border-radius: $radius-3xl;
@@ -140,7 +139,7 @@
     }
 
     img {
-      height: clamp(2.5rem, 4vw, 4rem);
+      height: clamp(2rem, 3.2vw, 3rem);
       width: auto;
     }
 
@@ -156,9 +155,9 @@
 
     .separator-bottom {
       position: absolute;
-      bottom: -1.125rem;
+      top: 50%;
       left: 50%;
-      transform: translateX(-50%);
+      transform: translate(-50%, -50%);
       height: auto;
       width: 100vw;
       z-index: -1;

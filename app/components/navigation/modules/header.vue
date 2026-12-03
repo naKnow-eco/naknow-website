@@ -1,6 +1,6 @@
 <template>
   <header :class="['header-desktop', { open: opened }]">
-    <img class="logo" src="/naknow.svg" width="298.09" height="214.47" alt="naknow logo" />
+    <img class="logo" src="/naknow.svg" width="110" height="69" alt="naknow logo" />
     <transition-group tag="ul" name="link" class="links">
       <li v-for="link in links" :key="link.href" class="link">
         <navigation-components-page-link :to="link.href" :external="link.external">
@@ -15,6 +15,12 @@
         </ul>
       </li>
     </transition-group>
+    <span
+      class="chevron"
+      @click="opened = !opened"
+    >
+      <svgo-navigation-header-chevron filled />
+    </span>
     <span
       class="menu-icon"
       @click="opened = !opened"
@@ -46,13 +52,13 @@ const links = computed(() => {
 
 <style scoped lang="postcss">
 .header-desktop {
-  height: 5rem;
+  height: 3rem;
   background-color: $white-light;
   z-index: $z-header;
   position: sticky;
   top: 0;
   width: 100%;
-  padding: 1.5rem 3.5rem;
+  padding: 0 2rem;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -64,7 +70,10 @@ const links = computed(() => {
     justify-content: flex-end;
     align-items: center;
     gap: 1.5rem;
-    padding-right: 1.25rem;
+    margin-right: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    border: 1px dashed $blue-light;
+    border-radius: $radius-lg;
     transition: transform 0.5s ease;
     transform: translateX(1rem);
 
@@ -112,6 +121,20 @@ const links = computed(() => {
     }
   }
 
+  .chevron {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+    color: $blue-light;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
   .menu-icon {
     display: inline-flex;
     width: 2rem;
@@ -129,8 +152,12 @@ const links = computed(() => {
   }
 
   .logo {
-    height: 10rem;
-    transform: translateY(2rem);
+    height: 5.5rem;
+    transform: translateY(1.75rem);
+    background-color: $white-light;
+    border-radius: $radius-lg;
+    padding: 0.625rem 1rem 1rem;
+    box-shadow: 1.125rem 1.125rem 1.875rem 0 rgba(134, 170, 192, 0.3);
   }
 
   &.open {

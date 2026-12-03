@@ -1,5 +1,9 @@
 <template>
   <section class="roadmap" id="mission">
+    <div class="chapter">
+      <h2 class="chapter-title">{{ $t('home.roadmap.chapter') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
+    </div>
     <div class="header">
       <h2>{{ $t("home.roadmap.title") }}</h2>
       <div class="objectives">
@@ -35,31 +39,64 @@
   overflow-x: hidden;
   @add-mixin section-padding;
 
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    .chapter-title {
+      margin: 0;
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+  }
+
   .header {
     @add-mixin container;
+    display: grid;
+    grid-template-columns: minmax(15rem, 22rem) 1fr;
+    gap: 3rem;
+    align-items: start;
+
+    @add-mixin media tablet {
+      grid-template-columns: 1fr;
+    }
+
+    @add-mixin media mobile {
+      grid-template-columns: 1fr;
+    }
 
     h2 {
       margin: 0;
-      text-transform: none;
+      text-transform: uppercase;
+      white-space: pre-wrap;
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 1.6;
+      align-self: flex-start;
     }
 
     .objectives {
-      margin-top: 4rem;
       width: 100%;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 4rem;
-      padding: 2rem;
+      gap: 2rem;
+      align-items: start;
 
       @add-mixin media tablet {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: stretch;
-        justify-content: space-evenly;
-        & > * {
-          width: calc(40%);
-        }
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
       }
 
       @add-mixin media mobile {

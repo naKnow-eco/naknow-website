@@ -2,6 +2,7 @@
   <section class="faq" id="faq">
     <div class="header">
       <h2>{{ $t('faq.title') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
     </div>
 
     <ui-container-box color="white" class="faq-card" spacing="lg">
@@ -41,11 +42,22 @@
     max-width: 80rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    align-items: center;
+    gap: 1rem;
 
     h2 {
-      width: 100%;
-      text-align: start;
+      width: auto;
+      align-self: center;
+      text-align: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
     }
   }
 
@@ -54,7 +66,7 @@
     max-width: 80rem;
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    gap: 1.5rem;
 
     .section {
       display: flex;

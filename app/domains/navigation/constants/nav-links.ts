@@ -34,13 +34,13 @@ export const NAV_LINKS: NavLink[] = [
     external: false,
   },
   {
-    name: 'header.links.events',
-    href: '#events',
+    name: 'header.links.projects',
+    href: '#projects',
     external: false,
   },
   {
-    name: 'header.links.projects',
-    href: '#projects',
+    name: 'header.links.events',
+    href: '#events',
     external: false,
   },
   {

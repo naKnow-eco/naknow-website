@@ -1,8 +1,8 @@
 {
     "home": {
         "hero": {
-            "title": "Building actionable environmental intelligence for the semiconductors and microelectronics industry",
-            "description": "<span class=\"color-gold-dark\">naKnow</span> is a collaborative initiative producing open scientific knowledge and environmental data on key digital components, to support informed decision-making across the digital value chain."
+            "title": "Building actionable environmental intelligence for the electronics and semiconductor industry",
+            "description": "<span class=\"color-gold-dark\">naKnow</span> is an international, federative platform for building environmental intelligence in the electronics and semiconductor industry; turning open knowledge into actionable environmental data to solve challenges common across the sector."
         },
         "cards": {
             "card-1": "Research-based and methodologically transparent",
@@ -16,30 +16,31 @@
                 "description": "Environmental considerations related to digital technologies are becoming increasingly central to industrial strategies, public action, and regulatory frameworks.\n\nLife Cycle Assessment (LCA), in particular, is widely used to evaluate environmental performance and to inform design choices, investment decisions, and policy orientations across the digital sector.\n\nTo be effective, LCA-based assessments rely on robust, transparent, and well-documented environmental knowledge.\n\nFor many fundamental digital components, however, this knowledge remains unevenly structured, difficult to access, or insufficiently harmonised across actors. This situation limits the comparability of results and weakens their consistent use in decision-making processes."
             },
             "details": {
-                "title": "Strengthening shared environmental knowledge on digital components is therefore essential to :",
+                "title": "Environmental knowledge is essential to :",
                 "values": [
-                    "Improve the robustness of LCA results",
-                    "Enable meaningful comparisons",
-                    "Support more consistent decisions across the digital value chain"
+                    "improve the robustness of LCA results",
+                    "enable meaningful comparisons",
+                    "support more consistent decisions"
                 ]
             }
         },
         "roadmap": {
-            "title": "naKnow’s mission is to make high-quality\nenvironmental knowledge on digital components openly and sustainably available, in order to strengthen the robustness, transparency, and usability of environmental assessments.",
+            "title": "naKnow’s mission is to build environmental intelligence for the electronics and semiconductor industry.\n\nIt is an international federating platform, a trusted place for all the stakeholders of the industry to share their work, showcase their expertise and solve common challenge together.\nFrom impactful projects to actionable results !",
             "objectives": {
                 "science": "Produce openly accessible scientific knowledge on key digital components",
                 "public": "Deliver open environmental datasets suitable for reuse by public authorities and practitioners",
                 "simple": "Facilitate informed decision-making for non-expert and expert stakeholders alike"
-            }
+            },
+            "chapter": "Missions and objectives"
         },
         "goal": {
             "title": "What naKnow delivers.",
             "open": {
-                "title": "An open online knowledge base documenting",
+                "title": "An open knowledge base documenting",
                 "values": [
                     "Manufacturing processes",
                     "Value chains",
-                    "And environmental assumptions for selected categories of digital components"
+                    "Environmental assumptions"
                 ]
             },
             "dataset": {
@@ -58,12 +59,13 @@
                 }
             },
             "models": {
+                "title": "For selected categories of digital components",
                 "values": [
-                    "Silicon wafers and derived components (CPU, GPU, RAM, SSD)",
+                    "Silicon wafers and Integrated Circuits (CPU, GPU, RAM, SSD)",
                     "Printed Circuit Boards (PCB)",
                     "Displays",
                     "Hard Disk Drives (HDD)",
-                    "Optical components, including receivers and lasers"
+                    "Optical components"
                 ]
             },
             "other": {
@@ -88,7 +90,7 @@
         },
         "contact": {
             "title": "contact",
-            "description": "This section is intended for anyone wishing to contribute, participate, join or ask any question regarding our work & its scope. Experts, partners, organizations, your feedbacks are very valuable!",
+            "description": "This section is intended for anyone wishing to join, contribute or ask any question regarding our work & its scope. Experts, organizations, partners, your feedbacks are very valuable!",
             "message": {
                 "text": "We would love to hear about your challenges & needs, let's unlock the situation together! Contact us directly through the following email & stay in touch with our activities.",
                 "email": {
@@ -140,7 +142,7 @@
         }
     },
     "faq": {
-        "title": "Frequently Asked Questions",
+        "title": "FAQ",
         "sections": [
             {
                 "title": "Membership / joining",

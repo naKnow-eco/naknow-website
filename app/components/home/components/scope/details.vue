@@ -4,7 +4,7 @@
       <ui-container-box
         class="box-1"
         color="dark"
-        spacing="xl"
+        spacing="md"
       >
         <h3>{{ $t('home.scope.details.title') }}</h3>
       </ui-container-box>
@@ -14,7 +14,7 @@
         class="box-2"
         color="white"
         border="gold"
-        spacing="xl"
+        spacing="md"
         shadow-line="blue"
       >
         <ul>
@@ -33,15 +33,14 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  padding-top: 12rem;
-  padding-bottom: 16rem;
+  padding-top: 4rem;
+  padding-bottom: 5rem;
 }
 
 .details {
   position: relative;
-  width: clamp(16rem, 25vw, 26rem);
+  width: clamp(14rem, 19.5vw, 15.625rem);
   aspect-ratio: 1 / 1;
-  transform: translateX(22%);
 
   img {
     position: absolute;
@@ -67,22 +66,23 @@
   }
 
   .box-1.box {
-    width: clamp(16rem, 33vw, 26rem);
+    width: clamp(11rem, 14vw, 14rem);
     position: absolute;
-    top: 2vw;
-    left: 3vw;
+    top: 0;
+    left: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    transform: translate(-67.5%, -75%);
+    transform: translate(-25%, -40%);
     z-index: 1;
     container-type: inline-size;
 
     h3 {
+      font-size: 0.8125rem;
       text-transform: uppercase;
       color: $white-light;
-      line-height: 1.3;
+      line-height: 1.35;
       text-align: end;
       margin: 0;
     }
@@ -90,20 +90,33 @@
 
   .box-2.box {
     position: absolute;
-    bottom: 0;
-    right: 0;
-    width: clamp(16rem, 33vw, 26rem);
+    bottom: -3rem;
+    right: -7.5rem;
+    width: clamp(12rem, 19.5vw, 15.625rem);
     display: flex;
     justify-content: center;
     align-items: center;
-    transform: translate(90%, 50%);
-    z-index: -1;
+    z-index: 1;
     container-type: inline-size;
+
+    @add-mixin media tablet {
+      right: -3rem;
+      bottom: -2.5rem;
+    }
+
+    @add-mixin media mobile {
+      right: 0;
+      bottom: -2.5rem;
+    }
 
     ul {
       list-style-position: inside;
       padding: 0;
       margin: 0;
+
+      li {
+        font-size: 0.8125rem;
+      }
     }
   }
 

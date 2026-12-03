@@ -14,20 +14,6 @@ export const PARTNERS: Partner[] = [
     url: 'https://resilio.tech/',
   },
   {
-    name: 'hubblo',
-    logo: '/img/partners/hubblo.svg',
-    logoWidth: 188,
-    logoHeight: 59,
-    url: 'https://hubblo.org',
-  },
-  {
-    name: 'tide',
-    logo: '/img/partners/tide.svg',
-    logoWidth: 72,
-    logoHeight: 62,
-    url: 'https://www.linkedin.com/in/etienne-lees-perasso?originalSubdomain=fr',
-  },
-  {
     name: 'tnd',
     logo: '/img/partners/tnd.avif',
     logoWidth: 790,
@@ -35,10 +21,24 @@ export const PARTNERS: Partner[] = [
     url: 'https://www.tndmetal.net/',
   },
   {
+    name: 'hubblo',
+    logo: '/img/partners/hubblo.svg',
+    logoWidth: 188,
+    logoHeight: 59,
+    url: 'https://hubblo.org',
+  },
+  {
     name: 'weloop',
     logo: '/img/partners/weloop.svg',
     logoWidth: 177,
     logoHeight: 59,
     url: 'https://weloop.org',
+  },
+  {
+    name: 'tide',
+    logo: '/img/partners/tide.svg',
+    logoWidth: 72,
+    logoHeight: 62,
+    url: 'https://www.linkedin.com/in/etienne-lees-perasso?originalSubdomain=fr',
   },
 ];

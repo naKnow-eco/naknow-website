@@ -37,5 +37,8 @@ lerna-debug.log*
 *.sln
 *.sw?
 
+# Figma comparison screenshots
+.figma-compare/
+
 # Lighthouse CI reports
 .lighthouseci/

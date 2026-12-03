@@ -1,5 +1,9 @@
 <template>
   <section class="goal" id="outputs">
+    <div class="chapter">
+      <h2 class="chapter-title">{{ $t('header.links.outputs') }}</h2>
+      <svgo-ui-hatches filled class="hatches" />
+    </div>
     <div class="open">
       <h2>{{ $t("home.goal.title") }}</h2>
       <ui-container-box class="description-card" color="white" spacing="lg">
@@ -9,26 +13,21 @@
             {{ $rt(item) }}
           </li>
         </ul>
-        <div class="knowledge-link">
-          <ui-button-external-link translation="home.goal.dataset.knowledge" />
-        </div>
       </ui-container-box>
       <div class="images">
         <img src="/img/manufacturing.webp" width="600" height="400" alt="Ruan Richard Rodrigues | unsplash.com" loading="lazy" />
         <img src="/img/circuit.webp" width="600" height="400" alt="Anne Nygård | unsplash.com" loading="lazy" />
-        <img src="/img/environment.webp" width="400" height="591" alt="Vitaliy Naumenko | unsplash.com" loading="lazy" />
+        <img src="/img/outputs-components.jpg" width="1920" height="1920" alt="Close-up of power transistors on a printed circuit board" loading="lazy" />
       </div>
     </div>
     <div class="content">
       <ui-container-box class="models" color="white" spacing="lg">
+        <h3>{{ $t('home.goal.models.title') }}</h3>
         <ul>
           <li v-for="(item, key) in $tm('home.goal.models.values')" :key="key">
             {{ $rt(item) }}
           </li>
         </ul>
-        <div class="dataset-link">
-          <ui-button-external-link translation="home.goal.dataset.environmental" />
-        </div>
       </ui-container-box>
       <div class="goal-points">
         <ui-container-box class="dataset" color="light" spacing="lg">
@@ -41,31 +40,17 @@
               {{ $rt(item) }}
             </li>
           </ul>
+          <div class="dataset-links">
+            <ui-button-external-link translation="home.goal.dataset.knowledge" variant="gold" />
+            <ui-button-external-link translation="home.goal.dataset.environmental" variant="gold" />
+          </div>
         </ui-container-box>
       </div>
-      <svgo-home-goal-earth filled class="earth" />
-      <div class="other-points">
-        <ui-container-box color="dark" class="tile" spacing="lg"  id="methods">
-          <h3>{{ $t("home.goal.other.review") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.modelling") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.analyses") }}</h3>
-        </ui-container-box>
-        <ui-container-box color="dark" class="tile" spacing="lg">
-          <h3>{{ $t("home.goal.other.documentation") }}</h3>
-        </ui-container-box>
-        <div class="arrows">
-          <svgo-home-goal-line-angle filled />
-          <svgo-home-goal-line-angle filled />
-        </div>
+      <div class="earth-wrapper">
+        <ui-icon-lines class="earth-hatches" color="gold" :scale="0.28" />
+        <svgo-home-goal-earth filled class="earth" />
       </div>
-      <ui-container-box class="conclusion" color="light" spacing="lg">
-        <h3>{{ $t("home.goal.conclusion") }}</h3>
-      </ui-container-box>
-      <ui-icon-lines class="background" color="gold" />
+      <ui-icon-lines class="background" color="blue" />
     </div>
   </section>
 </template>
@@ -80,6 +65,29 @@
   gap: 2rem;
   @add-mixin section-padding;
 
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    .chapter-title {
+      margin: 0;
+      align-self: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      color: $blue-dark;
+    }
+
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+  }
+
   .open {
     position: relative;
     width: 100%;
@@ -90,13 +98,17 @@
     gap: 2rem;
     padding-left: 0;
 
+    ul li {
+      list-style-position: outside;
+    }
+
+    h2 {
+      font-weight: 300;
+    }
+
     .description-card {
       align-self: flex-start;
       z-index: 1;
-
-      .knowledge-link {
-        margin-top: 1rem;
-      }
     }
 
     .images {
@@ -140,14 +152,6 @@
       top: clamp(-6rem, -6vw, -3rem);
       width: min(30rem, 90%);
       z-index: 3;
-
-      li {
-        list-style-position: outside;
-      }
-
-      .dataset-link {
-        margin-top: 1rem;
-      }
     }
 
     .goal-points {
@@ -168,94 +172,36 @@
           color: $white-light;
         }
 
-        .links {
-          position: absolute;
-          bottom: -2rem;
-          left: 0rem;
+        .dataset-links {
           display: flex;
-          flex-direction: column;
-          gap: 1rem;
-          transform: translateY(100%);
+          flex-wrap: wrap;
+          gap: 0.75rem;
+          margin-top: 1.25rem;
         }
       }
     }
 
-    .earth {
+    .earth-wrapper {
       align-self: flex-end;
-      width: 60%;
-      height: auto;
-      z-index: 2;
-    }
-
-    .other-points {
       position: relative;
-      align-self: flex-end;
-      margin-right: 8vw;
-      margin-bottom: 6rem;
-      width: clamp(62%, 42rem, 80%);
-      margin-top: calc(4rem - 2vw);
+      width: 30%;
+      z-index: 2;
 
-      .tile {
-        position: absolute;
-        max-width: clamp(33%, 18rem, 40%);
-        z-index: 3;
-
-        &:nth-child(1) {
-          top: calc(4vw - 4.25rem);
-          left: 0;
-          transform: translate(-50%, -50%);
-        }
-        &:nth-child(2) {
-          top: calc(4vw - 4.25rem);
-          left: 50%;
-          transform: translate(-50%, -50%);
-        }
-        &:nth-child(3) {
-          bottom: calc(4vw - 4.25rem);
-          left: 12%;
-          transform: translate(0, 50%);
-        }
-        &:nth-child(4) {
-          bottom: calc(4vw - 4.25rem);
-          right: 0;
-          transform: translate(25%, 50%);
-        }
-
-        @add-mixin media tablet {
-          h3 {
-            font-size: 0.875rem;
-          }
-        }
-        @add-mixin media mobile {
-          h3 {
-            font-size: 0.75rem;
-          }
-        }
-      }
-    }
-
-    .arrows {
-      width: 100%;
-      z-index: -1;
-      svg {
-        position: absolute;
+      .earth {
+        position: relative;
         width: 100%;
         height: auto;
-
-        &:nth-child(1) {
-          position: absolute;
-          transform: translateY(-100%);
-        }
-        &:nth-child(2) {
-          position: relative;
-          transform: rotate(180deg) scaleY(-1);
-        }
+        z-index: 1;
       }
-    }
 
-    .conclusion {
-      width: clamp(33%, 28rem, 100%);
-      transform: translateX(calc(10vw - 12.5%));
+      .earth-hatches {
+        position: absolute;
+        top: -3rem;
+        left: -3.5rem;
+        width: 10rem;
+        height: 12rem;
+        z-index: 0;
+      }
     }
 
     .background {
@@ -265,6 +211,7 @@
       width: clamp(50%, 28rem, 80%);
       height: calc(100% + 8rem);
       z-index: $z-background;
+      opacity: 0.4;
     }
   }
 }

@@ -2,22 +2,23 @@
   <section class="contact" id="contact">
     <div class="header">
       <h2>{{ $t('home.contact.title') }}</h2>
-      <p>{{ $t('home.contact.description') }}</p>
+      <svgo-ui-hatches filled class="hatches" />
     </div>
 
+    <svgo-home-scope-background filled class="wave" />
+
     <ui-container-box color="white" class="contact-card" spacing="lg">
+      <p class="intro">{{ $t('home.contact.description') }}</p>
       <p>{{ $t('home.contact.message.text') }}</p>
 
       <div class="actions">
-        <a
+        <ui-button-external-link
+          variant="light"
           :href="`mailto:${$t('home.contact.message.email.address')}`"
-          class="mail"
-        >
-          <svgo-social-mail filled class="mail-icon" />
-          <span>{{ $t('home.contact.message.email.address') }}</span>
-        </a>
+          :text="$t('home.contact.message.email.address')"
+        />
 
-        <ui-button-external-link translation="home.contact.message.linkedin" />
+        <ui-button-external-link translation="home.contact.message.linkedin" variant="dark" />
       </div>
     </ui-container-box>
   </section>
@@ -30,28 +31,44 @@
   flex-direction: column;
   align-items: center;
   gap: 2rem;
+  position: relative;
   @add-mixin section-padding;
 
   .header {
     width: 100%;
-    max-width: 80rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    align-items: center;
+    gap: 1rem;
 
     h2 {
-      width: 100%;
-      text-align: start;
+      width: auto;
+      align-self: center;
+      text-align: center;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: $blue-dark;
     }
 
-    p {
-      max-width: 60rem;
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
     }
+  }
+
+  .wave {
+    position: absolute;
+    left: 0;
+    bottom: -4rem;
+    width: clamp(20rem, 30vw, 34rem);
+    height: auto;
+    z-index: $z-background;
   }
 
   .contact-card {
     width: 100%;
-    max-width: 80rem;
+    max-width: 40rem;
 
     :deep(.inner-box) {
       display: flex;
@@ -60,8 +77,16 @@
       gap: 1rem;
     }
 
+    .intro {
+      font-weight: 700;
+      color: $blue-dark;
+      max-width: 60rem;
+      margin: 0;
+    }
+
     p {
       max-width: 60rem;
+      margin: 0;
     }
 
     .actions {
@@ -69,56 +94,13 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 1.5rem;
+      margin-top: 1rem;
 
-      .mail {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.75rem;
-        padding: 0.5rem 1rem;
-        background-color: $blue-dark;
-        color: $white-light;
-        border-radius: $radius-lg;
-        @add-mixin shadow;
-
-        @add-mixin transition-bounce 0.4s, 1.1;
-        transition-property: all;
-
-        .mail-icon {
-          width: 1.25rem;
-          height: auto;
-        }
-
-        &:hover {
-          background-color: $blue-light;
-          color: $blue-dark;
-          scale: 1.05;
-        }
-        &:focus {
-          outline-color: $gold-light;
-          scale: 1.05;
-        }
+      @add-mixin media mobile {
+        justify-content: center;
       }
 
-      :deep(.external-link) {
-        padding: 0.5rem 1rem;
-        background-color: $blue-dark;
-        color: $white-light;
-        border-radius: $radius-lg;
-        @add-mixin shadow;
 
-        @add-mixin transition-bounce 0.4s, 1.1;
-        transition-property: all;
-
-        &:hover {
-          background-color: $blue-light;
-          color: $blue-dark;
-          scale: 1.05;
-        }
-        &:focus {
-          outline-color: $gold-light;
-          scale: 1.05;
-        }
-      }
     }
   }
 }

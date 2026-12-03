@@ -38,6 +38,13 @@ export default defineNuxtConfig({
           crossorigin: 'anonymous',
         },
         {
+          rel: 'preload',
+          as: 'font',
+          type: 'font/woff2',
+          href: 'https://c.s-microsoft.com/static/fonts/segoe-ui/west-european/semibold/latest.woff2',
+          crossorigin: 'anonymous',
+        },
+        {
           rel: 'icon',
           type: 'image/svg+xml',
           href: '/small-light-naknow.svg',

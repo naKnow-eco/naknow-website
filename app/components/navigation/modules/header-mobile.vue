@@ -1,7 +1,7 @@
 <template>
   <header :class="['header-mobile', { open: opened }]">
     <div class="menu">
-      <img class="logo" src="/naknow.svg" width="298.09" height="214.47" alt="naknow logo" />
+      <img class="logo" src="/naknow.svg" width="110" height="69" alt="naknow logo" />
       <span
         class="menu-icon"
         @click="opened = !opened"
@@ -64,8 +64,8 @@ const links = computed(() => NAV_LINKS.map((link) => ({
 
   .menu {
     width: 100%;
-    height: 5rem;
-    padding: 1.5rem 3.5rem;
+    height: 3rem;
+    padding: 0 2rem;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -133,8 +133,12 @@ const links = computed(() => NAV_LINKS.map((link) => ({
   }
 
   .logo {
-    height: 10rem;
-    transform: translateY(2rem);
+    height: 5.5rem;
+    transform: translateY(1.75rem);
+    background-color: $white-light;
+    border-radius: $radius-lg;
+    padding: 0.625rem 1rem 1rem;
+    box-shadow: 1.125rem 1.125rem 1.875rem 0 rgba(134, 170, 192, 0.3);
     z-index: 1;
   }
 

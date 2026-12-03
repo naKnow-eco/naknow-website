@@ -205,3 +205,91 @@
     font-weight: 700;
     font-display: optional;
 }
+
+/* Metric-matched fallbacks: render the local system font at the webfont's
+   measured width so the font-display: swap causes no layout shift.
+   size-adjust measured per weight on the built site
+   (Helvetica Neue rendering vs the actual Lexend/Roboto faces). */
+@font-face {
+  font-family: 'Lexend Fallback';
+  src: local('Helvetica Neue'), local('Arial'), local('Segoe UI');
+  font-weight: 300;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 106.7%;
+}
+
+@font-face {
+  font-family: 'Lexend Fallback';
+  src: local('Helvetica Neue'), local('Arial'), local('Segoe UI');
+  font-weight: 400;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 105.9%;
+}
+
+@font-face {
+  font-family: 'Lexend Fallback';
+  src: local('Helvetica Neue'), local('Arial'), local('Segoe UI');
+  font-weight: 600;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 104.5%;
+}
+
+@font-face {
+  font-family: 'Lexend Fallback';
+  src: local('Helvetica Neue'), local('Arial'), local('Segoe UI');
+  font-weight: 700;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 106.1%;
+}
+
+@font-face {
+  font-family: 'Roboto Fallback';
+  src: local('Helvetica Neue'), local('Arial'), local('Segoe UI');
+  font-weight: 400;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 99.9%;
+}
+
+/* Metric-matched fallback for Segoe UI (CDN face): renders the local system font
+   at Segoe UI's measured width so the CDN swap causes no layout shift.
+   Measured against the actual Microsoft CDN faces on the built site. */
+@font-face {
+  font-family: 'SegoeUI Fallback';
+  src: local('Helvetica Neue'), local('Arial');
+  font-weight: 300;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 97.7%;
+}
+
+@font-face {
+  font-family: 'SegoeUI Fallback';
+  src: local('Helvetica Neue'), local('Arial');
+  font-weight: 400;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 97.5%;
+}
+
+@font-face {
+  font-family: 'SegoeUI Fallback';
+  src: local('Helvetica Neue'), local('Arial');
+  font-weight: 600;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 104.5%;
+}
+
+@font-face {
+  font-family: 'SegoeUI Fallback';
+  src: local('Helvetica Neue'), local('Arial');
+  font-weight: 700;
+  ascent-override: 90%;
+  descent-override: 25%;
+  size-adjust: 93.2%;
+}

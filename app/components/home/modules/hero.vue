@@ -5,14 +5,15 @@
       <svgo-naknow-small class="naknow-small" />
       <p class="description" v-html="$t('home.hero.description')" />
       <div class="links">
-        <a class="press-release" href="/NAKNOW_press_release.pdf" download>
+        <ui-link-text-link tag="a" href="/NAKNOW_press_release.pdf" download>
           Press release
-        </a>
+        </ui-link-text-link>
         <span class="separator">|</span>
         <div ref="dropdown" class="dropdown">
-          <button
-            class="press-release toggle"
+          <ui-link-text-link
+            tag="button"
             type="button"
+            class="toggle"
             aria-haspopup="true"
             :aria-expanded="documentsOpen"
             aria-controls="association-documents"
@@ -20,7 +21,8 @@
           >
             <span class="label">naKnow Association</span>
             <span class="caret" :class="{ open: documentsOpen }" aria-hidden="true" />
-          </button>          <transition name="dropdown">
+          </ui-link-text-link>
+          <transition name="dropdown">
             <ul
               v-show="documentsOpen"
               id="association-documents"
@@ -93,7 +95,12 @@ onBeforeUnmount(() => {
     width: clamp(28rem, 75%, 60rem);
     padding: 6rem;
     gap: 2rem;
-    z-index: 1;
+    z-index: 2;
+    pointer-events: none;
+
+    .links {
+      pointer-events: auto;
+    }
 
     @add-mixin media tablet {
       padding: 4rem;
@@ -108,6 +115,7 @@ onBeforeUnmount(() => {
 
     .title {
       color: $white-light;
+      font-size: $text-3xl;
       text-align: start;
       text-transform: uppercase;
     }
@@ -120,20 +128,12 @@ onBeforeUnmount(() => {
       display: flex;
       align-items: center;
       gap: 0.75rem;
+      position: relative;
+      z-index: 2;
     }
 
     .separator {
       color: $gold-dark;
-    }
-
-    .press-release {
-      color: $gold-dark;
-      font-weight: 600;
-      text-decoration: underline;
-
-      &:hover {
-        color: $white-light;
-      }
     }
 
     .dropdown {

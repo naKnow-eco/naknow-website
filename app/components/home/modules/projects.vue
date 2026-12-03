@@ -1,9 +1,8 @@
 <template>
   <section class="projects" id="projects">
     <div class="header">
-      <ui-icon-lines />
       <h2>{{ $t('home.projects.title') }}</h2>
-      <ui-icon-lines />
+      <svgo-ui-hatches filled class="hatches" />
     </div>
 
     <div class="project project-first">
@@ -16,7 +15,7 @@
         <p class="details">{{ $t('home.projects.project1.details') }}</p>
       </div>
       <div class="visual">
-        <nuxt-img src="/img/projects-five-fantastics.webp" width="1024" height="1024" alt="Illustration of the five core component families" loading="lazy" />
+      <img src="/img/projects-five-fantastics.png" width="4000" height="4001" alt="Illustration of the five core component families" loading="lazy" />
       </div>
     </div>
 
@@ -33,6 +32,15 @@
         <p class="details">{{ $t('home.projects.project2.details') }}</p>
       </div>
     </div>
+
+    <div class="bottom">
+      <svgo-home-doted-line filled />
+      <ui-container-box color="white" class="france-2030" spacing="md">
+        <svgo-naknow-full filled />
+        <p>{{ $t('home.partners.france2030') }}</p>
+        <svgo-home-partners-france-2030 filled />
+      </ui-container-box>
+    </div>
   </section>
 </template>
 
@@ -47,23 +55,29 @@
 
   .header {
     display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 1rem;
     width: 100%;
-    justify-content: stretch;
 
     h2 {
-      width: max(33%, 16rem);
+      width: auto;
       margin: 0;
+      align-self: center;
+      font-weight: 700;
       text-transform: uppercase;
       text-align: center;
       color: $blue-dark;
     }
 
+    .hatches {
+      width: clamp(11rem, 17vw, 17rem);
+      height: auto;
+      color: $blue-light;
+    }
+
     .home-lines {
-      flex: 1;
-      height: 6rem;
-      color: $gold-light;
+      display: none;
     }
   }
 
@@ -75,7 +89,11 @@
     width: 100%;
     max-width: 80rem;
 
-    @add-mixin media lt-WXGA {
+    @add-mixin media tablet {
+      grid-template-columns: 1fr;
+    }
+
+    @add-mixin media mobile {
       grid-template-columns: 1fr;
     }
 
@@ -125,23 +143,71 @@
 
       img {
         width: 100%;
-        max-width: 28rem;
+        max-width: 22rem;
         height: auto;
         border-radius: $radius-xl;
-        @add-mixin shadow;
       }
     }
   }
 
   .project-first {
     .visual {
-      @add-mixin media lt-WXGA { order: -1; }
+      @add-mixin media tablet { order: -1; }
+      @add-mixin media mobile { order: -1; }
     }
   }
 
   .project-second {
+    .visual img {
+      background-color: $gray-light;
+    }
+
     .visual {
-      @add-mixin media lt-WXGA { order: -1; }
+      @add-mixin media tablet { order: -1; }
+      @add-mixin media mobile { order: -1; }
+    }
+  }
+
+  .bottom {
+    width: calc(100vw - 1rem);
+    margin: 0 calc(-1 * $size-padding);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 1.25rem 0;
+
+    svg {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: auto;
+      transform: translateY(-50%);
+    }
+
+    .france-2030 {
+      position: relative;
+      display: flex;
+      height: 4.5rem;
+
+      &:deep(.inner-box) {
+        display: flex;
+        gap: 1.25rem;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      svg {
+        position: relative;
+        flex-shrink: 0;
+        height: 3rem;
+        width: auto;
+      };
+
+      p {
+        font-size: 0.8125rem;
+        max-width: 24rem;
+      }
     }
   }
 }

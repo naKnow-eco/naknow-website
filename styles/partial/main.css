@@ -62,3 +62,8 @@ ul {
     list-style: inside '\2022  ';
   }
 }
+
+::selection {
+  background-color: $gold-light;
+  color: $blue-dark;
+}

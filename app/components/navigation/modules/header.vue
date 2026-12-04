@@ -67,7 +67,7 @@ const links = computed(() => {
     border-radius: $radius-lg;
     transition:
       opacity 0.3s ease,
-      transform 0.5s ease,
+      transform 0.3s ease,
       visibility 0.3s ease;
     transform: translateX(1rem);
   }

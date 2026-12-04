@@ -74,7 +74,7 @@ const links = computed(() => NAV_LINKS.map((link) => ({
   .links {
     transition: max-height 0.5s ease;
     background-color: $white-light;
-    max-height: 20rem;
+    max-height: 40rem;
     overflow: hidden;
     box-sizing: border-box;
 
@@ -85,7 +85,7 @@ const links = computed(() => NAV_LINKS.map((link) => ({
       flex-direction: column;
       align-items: flex-end;
       gap: 1.5rem;
-      padding: 1.25rem;
+      padding: 1.25rem 1.25rem 3rem;
     }
 
     .sub-links {

@@ -71,6 +71,11 @@ defineProps<{
   .middleground { transform: none; }
   .foreground { transform: translate(4rem, -3rem); }
 
+  /* the last card mirrors leftward so the explode never leaves the viewport */
+  &:last-child {
+    .foreground { transform: translate(-4rem, -3rem); }
+  }
+
   /* invisible hit area covering the exploded spread, so hovering the lifted
      white card also triggers the explode */
   &::after {
@@ -79,11 +84,21 @@ defineProps<{
     inset: -5rem -6rem -3.5rem -2rem;
   }
 
+  &:last-child::after {
+    inset: -5rem -2rem -3.5rem -6rem;
+  }
+
   @media (hover: hover) {
     &:hover {
       .background { transform: translate(-1.5rem, -1.5rem); }
       .middleground { transform: translate(3rem, 3rem); }
       .foreground { transform: translate(5.5rem, -4.5rem); }
+    }
+
+    &:last-child:hover {
+      .background { transform: translate(1.5rem, -1.5rem); }
+      .middleground { transform: translate(-3rem, 3rem); }
+      .foreground { transform: translate(-5.5rem, -4.5rem); }
     }
   }
 }

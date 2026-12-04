@@ -2,6 +2,10 @@
 @define-mixin container {
   max-width: 80rem;
   width: 100%;
+
+  @media (min-width: 1600px) {
+    max-width: none;
+  }
 }
 
 @define-mixin section-padding {

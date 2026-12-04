@@ -104,7 +104,7 @@
     @add-mixin media mobile-tablet {
       justify-content: center;
       padding-right: 0;
-      padding-bottom: 5rem;
+      padding-bottom: 6.5rem;
     }
 
     @add-mixin media tablet {

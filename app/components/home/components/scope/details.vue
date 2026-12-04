@@ -100,15 +100,15 @@
     container-type: inline-size;
 
     @add-mixin media tablet {
-      right: -2rem;
-      bottom: -2rem;
-      width: 55%;
+      right: -1.5rem;
+      bottom: -2.5rem;
+      width: 12rem;
     }
 
     @add-mixin media mobile {
       right: -0.5rem;
-      bottom: -2rem;
-      width: 60%;
+      bottom: -2.5rem;
+      width: 11rem;
     }
 
     ul {

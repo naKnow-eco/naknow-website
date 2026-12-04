@@ -65,8 +65,8 @@
   .header {
     @add-mixin container;
     display: grid;
-    grid-template-columns: minmax(15rem, 22rem) 1fr;
-    gap: 3rem;
+    grid-template-columns: minmax(15rem, 27rem) 1fr;
+    gap: 4rem;
     align-items: start;
 
     @add-mixin media tablet {
@@ -90,7 +90,8 @@
     .objectives {
       width: 100%;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 22rem));
+      justify-content: space-between;
       gap: 2rem;
       align-items: start;
 

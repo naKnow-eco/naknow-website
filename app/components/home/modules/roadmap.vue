@@ -109,11 +109,6 @@
       justify-content: space-evenly;
       gap: 2rem;
 
-      @add-mixin media tablet {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1.5rem;
-      }
-
       @add-mixin media mobile {
         grid-template-columns: 1fr;
       }

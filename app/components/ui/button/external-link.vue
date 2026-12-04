@@ -37,8 +37,11 @@ const resolvedText = computed(() => props.text ?? $t(`${props.translation}.text`
   border-radius: $radius-lg;
   @add-mixin shadow;
 
-  @add-mixin transition-bounce 0.4s, 1.1;
-  transition-property: all;
+  transition:
+    scale 0.3s cubic-bezier(0.175, 0.9, 0.3, 1.1),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 160ms cubic-bezier(0.175, 0.9, 0.3, 1.1);
 
   .nuxt-icon {
     width: 1rem;

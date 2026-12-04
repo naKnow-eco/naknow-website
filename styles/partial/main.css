@@ -7,6 +7,16 @@ html {
   html {
     scroll-behavior: auto;
   }
+
+  /* keep fades, drop movement: the card entrance settles instantly,
+     the card explode retargets without the travel */
+  .cards > * {
+    animation-duration: 0.01ms;
+  }
+
+  .cards .card {
+    transition-duration: 0.01ms;
+  }
 }
 
 h1, h2, h3, h4, h5, h6 {

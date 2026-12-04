@@ -93,14 +93,14 @@ const endTransition = (el: Element) => {
       height: 1.25rem;
       flex-shrink: 0;
       color: $gold-dark;
-      transition: transform 0.3s ease;
+      transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
 
       &::before,
       &::after {
         content: '';
         position: absolute;
         background-color: currentColor;
-        transition: transform 0.3s ease;
+        transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
       }
 
       &::before {
@@ -141,7 +141,7 @@ const endTransition = (el: Element) => {
 
   .answer-wrapper {
     overflow: hidden;
-    transition: height 0.3s ease;
+    transition: height 0.3s cubic-bezier(0.23, 1, 0.32, 1);
   }
 
   .answer {

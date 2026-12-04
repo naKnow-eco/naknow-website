@@ -105,7 +105,7 @@ const links = computed(() => {
         background-color: $white-light;
         border-radius: $radius-lg;
         @add-mixin shadow;
-        transition: all 0.3s ease 0.15s;
+        transition: opacity 0.3s ease 0.15s, transform 0.3s ease 0.15s;
         width: max-content;
         transform: translateY(100%) translateX(-50%);
 
@@ -129,7 +129,7 @@ const links = computed(() => {
     height: 2rem;
     color: $blue-dark;
     cursor: pointer;
-    transition: transform 0.3s ease;
+    transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
 
     svg {
       width: 100%;
@@ -161,7 +161,7 @@ const links = computed(() => {
 .link {
   &-enter-active,
   &-leave-active {
-    transition: all 0.3s ease;
+    transition: opacity 0.3s ease;
     transition-delay: 0.2s;
   }
   &-enter-from,

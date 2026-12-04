@@ -132,6 +132,7 @@
     display: flex;
     justify-content: center;
     width: 100%;
+    margin-top: 3rem;
 
     .separator-bottom {
       position: absolute;

@@ -153,6 +153,12 @@ const formatDate = (date: string): string =>
     color: $blue-dark;
     text-decoration: none;
     font-weight: 500;
+    min-width: 0;
+    overflow-wrap: anywhere;
+
+    .linkedin-icon {
+      flex-shrink: 0;
+    }
 
     &:hover {
       text-decoration: underline;

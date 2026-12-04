@@ -22,6 +22,22 @@ defineProps<{
   align-items: flex-start;
   gap: 0.75rem;
 
+  @add-mixin media mobile-tablet {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1rem;
+    align-items: center;
+
+    .text {
+      padding-left: 0;
+    }
+
+    .hatches {
+      grid-column: 1 / -1;
+      margin-top: 0.5rem;
+    }
+  }
+
   .text {
     margin: 0;
     font-size: 0.875rem;

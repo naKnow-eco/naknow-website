@@ -46,7 +46,10 @@ const resolvedText = computed(() => props.text ?? $t(`${props.translation}.text`
     margin-bottom: inherit;
   }
 
-  &:hover { scale: 1.05; }
+  @media (hover: hover) {
+    &:hover { scale: 1.05; }
+  }
+
   &:focus { outline-color: $gold-light; scale: 1.05; }
   &:active {
     transform: scale(0.97);

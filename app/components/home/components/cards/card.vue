@@ -79,10 +79,12 @@ defineProps<{
     inset: -5rem -6rem -3.5rem -2rem;
   }
 
-  &:hover {
-    .background { transform: translate(-1.5rem, -1.5rem); }
-    .middleground { transform: translate(3rem, 3rem); }
-    .foreground { transform: translate(5.5rem, -4.5rem); }
+  @media (hover: hover) {
+    &:hover {
+      .background { transform: translate(-1.5rem, -1.5rem); }
+      .middleground { transform: translate(3rem, 3rem); }
+      .foreground { transform: translate(5.5rem, -4.5rem); }
+    }
   }
 }
 </style>

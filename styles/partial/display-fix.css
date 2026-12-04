@@ -601,6 +601,11 @@ video {
   display: none;
 }
 
+/* touch: no gray flash on tap — press feedback comes from :active states */
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
 
 .sr-only {
   position: absolute;

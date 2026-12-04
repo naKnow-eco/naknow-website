@@ -33,8 +33,7 @@ const isPageLink = computed(() => {
   &.active { color: $gold-dark; }
 
   &:hover {
-    color: $blue-light;
-    &.active { color: $gold-light; }
+    color: $gold-dark;
   }
 }
 </style>

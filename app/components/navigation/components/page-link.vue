@@ -29,6 +29,7 @@ const isPageLink = computed(() => {
 <style scoped lang="postcss">
 .page-link {
   color: $blue-dark;
+  transition: color 0.2s ease;
 
   &.active { color: $gold-dark; }
 

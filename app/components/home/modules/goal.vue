@@ -125,8 +125,6 @@
       @add-mixin media mobile-tablet {
         top: 0;
         margin-bottom: 2rem;
-        grid-template-columns: 1fr;
-        row-gap: 1rem;
       }
 
       @add-mixin media lt-SVGA {

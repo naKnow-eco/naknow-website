@@ -10,19 +10,19 @@
         <h3>{{ $t('home.events.upcoming') }}</h3>
         <ul class="event-list">
           <li v-for="event in upcoming" :key="event.linkedInUrl" class="event-item">
-            <ui-container-box class="event-card" color="white" spacing="md">
+            <nuxt-link
+              external
+              :href="event.linkedInUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="event-card"
+            >
               <time :datetime="event.date">{{ formatDate(event.date) }}</time>
-              <nuxt-link
-                external
-                :href="event.linkedInUrl"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="event-link"
-              >
-                <span>{{ event.title }}</span>
+              <span class="event-title">
+                {{ event.title }}
                 <svgo-social-linkedin filled class="linkedin-icon" />
-              </nuxt-link>
-            </ui-container-box>
+              </span>
+            </nuxt-link>
           </li>
         </ul>
       </div>
@@ -31,19 +31,19 @@
         <h3>{{ $t('home.events.past') }}</h3>
         <ul class="event-list">
           <li v-for="event in past" :key="event.linkedInUrl" class="event-item">
-            <ui-container-box class="event-card" color="white" spacing="md">
+            <nuxt-link
+              external
+              :href="event.linkedInUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="event-card"
+            >
               <time :datetime="event.date">{{ formatDate(event.date) }}</time>
-              <nuxt-link
-                external
-                :href="event.linkedInUrl"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="event-link"
-              >
-                <span>{{ event.title }}</span>
+              <span class="event-title">
+                {{ event.title }}
                 <svgo-social-linkedin filled class="linkedin-icon" />
-              </nuxt-link>
-            </ui-container-box>
+              </span>
+            </nuxt-link>
           </li>
         </ul>
       </div>
@@ -132,11 +132,32 @@ const formatDate = (date: string): string =>
 
   .event-card {
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem;
+    background-color: $white-light;
+    color: $blue-dark;
+    border-radius: $radius-lg;
+    @add-mixin shadow;
 
-    &:deep(.inner-box) {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
+    transition:
+      scale 0.3s cubic-bezier(0.175, 0.9, 0.3, 1.1),
+      transform 160ms cubic-bezier(0.175, 0.9, 0.3, 1.1),
+      box-shadow 0.3s ease;
+
+    @media (hover: hover) {
+      &:hover {
+        scale: 1.02;
+      }
+    }
+
+    &:focus { outline-color: $gold-light; scale: 1.02; }
+
+    &:active {
+      transform: scale(0.97);
+      transition-duration: 160ms;
     }
 
     time {
@@ -144,24 +165,14 @@ const formatDate = (date: string): string =>
       color: $blue-dark;
       font-weight: 500;
     }
-  }
 
-  .event-link {
-    display: inline-flex;
-    align-items: flex-start;
-    gap: 0.75rem;
-    color: $blue-dark;
-    text-decoration: none;
-    font-weight: 500;
-    min-width: 0;
-    overflow-wrap: anywhere;
-
-    .linkedin-icon {
-      flex-shrink: 0;
-    }
-
-    &:hover {
-      text-decoration: underline;
+    .event-title {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-weight: 500;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .linkedin-icon {

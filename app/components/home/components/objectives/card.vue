@@ -17,32 +17,30 @@ defineProps<{
 
 <style scoped lang="postcss">
 .objective {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: 0.875rem;
-  align-items: start;
-  align-content: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
 
   .text {
     margin: 0;
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
     font-weight: 400;
-    line-height: 1.4;
+    line-height: 1.45;
     color: $blue-dark;
+    padding-left: 1.25rem;
   }
 
   .hatches {
-    grid-column: 1 / -1;
     width: 100%;
     height: auto;
-    margin-top: 0.375rem;
     color: $blue-light;
   }
 
   .image {
     position: relative;
-    width: 4rem;
-    height: 4rem;
+    width: 3.5rem;
+    height: 3.5rem;
 
     display: flex;
     align-items: center;

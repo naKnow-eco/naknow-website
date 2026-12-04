@@ -25,13 +25,14 @@
             }
         },
         "roadmap": {
-            "title": "naKnow’s mission is to build environmental intelligence for the electronics and semiconductor industry.\n\nIt is an international federating platform, a trusted place for all the stakeholders of the industry to share their work, showcase their expertise and solve common challenge together.\nFrom impactful projects to actionable results !",
+            "title": "naKnow's mission is to build environmental intelligence for the electronics and semiconductor industry.",
             "objectives": {
                 "science": "Produce openly accessible scientific knowledge on key digital components",
                 "public": "Deliver open environmental datasets suitable for reuse by public authorities and practitioners",
                 "simple": "Facilitate informed decision-making for non-expert and expert stakeholders alike"
             },
-            "chapter": "Missions and objectives"
+            "chapter": "Missions and objectives",
+            "subtitle": "It is an international federating platform, a trusted place for all the stakeholders of the industry to share their work, showcase their expertise and solve common challenge together.\nFrom impactful projects to actionable results !"
         },
         "goal": {
             "title": "What naKnow delivers.",

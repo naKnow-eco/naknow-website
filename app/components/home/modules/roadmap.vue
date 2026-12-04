@@ -5,7 +5,10 @@
       <svgo-ui-hatches filled class="hatches" />
     </div>
     <div class="header">
-      <h2>{{ $t("home.roadmap.title") }}</h2>
+      <div class="mission">
+        <h2>{{ $t("home.roadmap.title") }}</h2>
+        <p>{{ $t("home.roadmap.subtitle") }}</p>
+      </div>
       <div class="objectives">
         <home-components-objectives-card
           v-for="(card, key) in $tm('home.roadmap.objectives')"
@@ -65,7 +68,7 @@
   .header {
     @add-mixin container;
     display: grid;
-    grid-template-columns: minmax(15rem, 27rem) 1fr;
+    grid-template-columns: minmax(15rem, 22rem) 1fr;
     gap: 4rem;
     align-items: start;
 
@@ -77,21 +80,33 @@
       grid-template-columns: 1fr;
     }
 
-    h2 {
-      margin: 0;
-      text-transform: uppercase;
-      white-space: pre-wrap;
-      font-size: 0.875rem;
-      font-weight: 400;
-      line-height: 1.6;
-      align-self: flex-start;
+    .mission {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+
+      h2 {
+        margin: 0;
+        text-transform: uppercase;
+        font-size: 0.875rem;
+        font-weight: 400;
+        line-height: 1.6;
+      }
+
+      p {
+        margin: 0;
+        white-space: pre-wrap;
+        font-size: 0.875rem;
+        font-weight: 400;
+        line-height: 1.6;
+      }
     }
 
     .objectives {
       width: 100%;
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 22rem));
-      justify-content: space-between;
+      grid-template-columns: repeat(3, minmax(0, 11rem));
+      justify-content: space-evenly;
       gap: 2rem;
       align-items: start;
 

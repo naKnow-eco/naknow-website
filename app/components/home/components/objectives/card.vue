@@ -34,6 +34,7 @@ defineProps<{
   .hatches {
     width: 100%;
     height: auto;
+    margin-top: auto;
     color: $blue-light;
   }
 

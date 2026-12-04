@@ -108,7 +108,6 @@
       grid-template-columns: repeat(3, minmax(0, 11rem));
       justify-content: space-evenly;
       gap: 2rem;
-      align-items: start;
 
       @add-mixin media tablet {
         grid-template-columns: repeat(3, 1fr);

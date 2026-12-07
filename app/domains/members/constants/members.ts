@@ -36,9 +36,9 @@ export const MEMBERS: Member[] = [
   },
   {
     name: 'CMi',
-    logo: '/img/members/cmi.png',
-    logoWidth: 2339,
-    logoHeight: 1371,
+    logo: '/img/members/cmi.webp',
+    logoWidth: 400,
+    logoHeight: 234,
     url: 'https://www.epfl.ch/research/facilities/cmi/',
   },
   {

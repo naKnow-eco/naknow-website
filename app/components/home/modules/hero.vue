@@ -44,6 +44,7 @@ const documents = [
   { label: 'Articles of Association', href: '/ArticlesOfTheAssociation.pdf' },
   { label: 'Internal Rules', href: '/InternalRules.pdf' },
   { label: 'Antitrust Compliance Policy', href: '/AntitrustCompliancePolicy.pdf' },
+  { label: 'AI Usage Charter', href: '/AIUsageCharter.pdf' },
 ];
 
 const documentsOpen = ref(false);

@@ -5,7 +5,7 @@
       <svgo-naknow-small class="naknow-small" />
       <p class="description" v-html="$t('home.hero.description')" />
       <div class="links">
-        <a class="press-release" href="/NAKNOW_press_release.pdf" download>
+        <a class="press-release" href="/naKnow_press_release.pdf" download>
           Press release
         </a>
         <span class="separator">|</span>
@@ -41,10 +41,10 @@
 
 <script setup lang="ts">
 const documents = [
-  { label: 'Articles of Association', href: '/ArticlesOfTheAssociation.pdf' },
-  { label: 'Internal Rules', href: '/InternalRules.pdf' },
-  { label: 'Antitrust Compliance Policy', href: '/AntitrustCompliancePolicy.pdf' },
-  { label: 'AI Usage Charter', href: '/AIUsageCharter.pdf' },
+  { label: 'Articles of Association', href: '/naKnow_articles_of_the_association.pdf' },
+  { label: 'Internal Rules', href: '/naKnow_internal_rules.pdf' },
+  { label: 'Antitrust Compliance Policy', href: '/naKnow_antitrust_compliance_policy.pdf' },
+  { label: 'AI Usage Charter', href: '/naKnow_ai_usage_charter.pdf' },
 ];
 
 const documentsOpen = ref(false);

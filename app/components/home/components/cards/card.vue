@@ -58,11 +58,20 @@ defineProps<{
     &.foreground {
       background-color: $white-light;
       text-wrap: wrap;
-      text-align: end;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
       z-index: 1;
       padding: 1rem;
       @add-mixin shadow;
       text-transform: uppercase;
+
+      h2 {
+        width: 100%;
+        align-self: center;
+        font-size: $text-xl;
+        line-height: 1.3;
+      }
     }
   }
 

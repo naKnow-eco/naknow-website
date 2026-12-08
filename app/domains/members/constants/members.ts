@@ -1,0 +1,51 @@
+export const MEMBERS: Member[] = [
+  {
+    name: 'Evea',
+    logo: '/img/members/evea.svg',
+    logoWidth: 500,
+    logoHeight: 368,
+    url: 'https://evea-conseil.com/',
+  },
+  {
+    name: 'Resilio',
+    logo: '/img/members/resilio.svg',
+    logoWidth: 179,
+    logoHeight: 40,
+    url: 'https://resilio.tech/',
+  },
+  {
+    name: 'hubblo',
+    logo: '/img/members/hubblo.svg',
+    logoWidth: 128,
+    logoHeight: 40,
+    url: 'https://hubblo.org',
+  },
+  {
+    name: 'tide',
+    logo: '/img/partners/tide.svg',
+    logoWidth: 72,
+    logoHeight: 62,
+    url: 'https://www.linkedin.com/in/etienne-lees-perasso?originalSubdomain=fr',
+  },
+  {
+    name: 'tnd',
+    logo: '/img/partners/tnd.avif',
+    logoWidth: 790,
+    logoHeight: 280,
+    url: 'https://www.tndmetal.net/',
+  },
+  {
+    name: 'CMi',
+    logo: '/img/members/cmi.webp',
+    logoWidth: 400,
+    logoHeight: 234,
+    url: 'https://www.epfl.ch/research/facilities/cmi/',
+  },
+  {
+    name: 'weloop',
+    logo: '/img/members/weloop.svg',
+    logoWidth: 1759,
+    logoHeight: 480,
+    url: 'https://weloop.org',
+  },
+];

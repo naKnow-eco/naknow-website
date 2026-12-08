@@ -13,6 +13,8 @@
 
     <home-modules-partners />
 
+    <home-modules-members />
+
     <home-modules-events />
 
     <home-modules-projects />

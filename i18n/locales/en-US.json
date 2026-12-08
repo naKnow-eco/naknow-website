@@ -12,11 +12,11 @@
         "scope": {
             "title": "Understand the scope of naKnow",
             "knowledge": {
-                "title": "Strengthening environmental knowledge on digital components.",
-                "description": "Environmental considerations related to digital technologies are becoming increasingly central to industrial strategies, public action, and regulatory frameworks.\n\nLife Cycle Assessment (LCA), in particular, is widely used to evaluate environmental performance and to inform design choices, investment decisions, and policy orientations across the digital sector.\n\nTo be effective, LCA-based assessments rely on robust, transparent, and well-documented environmental knowledge.\n\nFor many fundamental digital components, however, this knowledge remains unevenly structured, difficult to access, or insufficiently harmonised across actors. This situation limits the comparability of results and weakens their consistent use in decision-making processes."
+                "title": "Strengthening environmental intelligence on digital components.",
+                "description": "Environmental considerations related to digital technologies are becoming increasingly central to industrial strategies, public action, and regulatory frameworks.\n\nLife Cycle Assessment (LCA), in particular, is widely used to evaluate environmental performance and to inform design choices, investment decisions, and policy orientations across the digital sector.\n\nTo be effective, LCA-based assessments rely on robust, transparent, and well-documented environmental intelligence.\n\nFor many fundamental digital components, however, this knowledge remains unevenly structured, difficult to access, or insufficiently harmonised across actors. This situation limits the comparability of results and weakens their consistent use in decision-making processes."
             },
             "details": {
-                "title": "Environmental knowledge is essential to :",
+                "title": "Environmental intelligence is essential to :",
                 "values": [
                     "improve the robustness of LCA results",
                     "enable meaningful comparisons",

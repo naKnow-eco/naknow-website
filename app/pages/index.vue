@@ -11,8 +11,6 @@
       <home-modules-axes />
     </div>
 
-    <home-modules-partners />
-
     <home-modules-members />
 
     <home-modules-events />

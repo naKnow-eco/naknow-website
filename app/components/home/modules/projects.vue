@@ -36,9 +36,7 @@
     <div class="bottom">
       <svgo-home-doted-line filled />
       <ui-container-box color="white" class="france-2030" spacing="md">
-        <svgo-naknow-full filled />
         <p>{{ $t('home.partners.france2030') }}</p>
-        <svgo-home-partners-france-2030 filled />
       </ui-container-box>
     </div>
   </section>
@@ -196,13 +194,6 @@
         flex-direction: row;
         align-items: center;
       }
-
-      svg {
-        position: relative;
-        flex-shrink: 0;
-        height: 3rem;
-        width: auto;
-      };
 
       p {
         font-size: 0.8125rem;

@@ -48,4 +48,11 @@ export const MEMBERS: Member[] = [
     logoHeight: 480,
     url: 'https://weloop.org',
   },
+  {
+    name: 'ULiège',
+    logo: '/img/members/uliege.svg',
+    logoWidth: 327,
+    logoHeight: 143,
+    url: 'https://www.uliege.be/',
+  },
 ];

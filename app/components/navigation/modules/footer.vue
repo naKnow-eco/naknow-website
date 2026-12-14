@@ -2,10 +2,13 @@
   <footer>
     <div>
       <svgo-naknow-full filled class="naknow-logo" />
-      <div class="social">
-        <nuxt-link to="https://www.linkedin.com/company/naknow-eco" target="_blank" aria-label="LinkedIn"><svgo-social-linkedin filled class="social-icon" /></nuxt-link>
-        <span> | </span>
-        <nuxt-link to="mailto:contact@naknow.eco">contact@naknow.eco</nuxt-link>
+      <div class="contact">
+        <div class="social">
+          <nuxt-link to="https://www.linkedin.com/company/naknow-eco" target="_blank" aria-label="LinkedIn"><svgo-social-linkedin filled class="social-icon" /></nuxt-link>
+          <span> | </span>
+          <nuxt-link to="mailto:contact@naknow.eco">contact@naknow.eco</nuxt-link>
+        </div>
+        <address>EPFL Innovation Park, Building C, 1015, Lausanne, Switzerland</address>
       </div>
     </div>
     <div>
@@ -20,11 +23,10 @@
 
 <style scoped lang="postcss">
 footer {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   position: relative;
-  flex-direction: row;
-  align-items: stretch;
-  justify-content: space-between;
+  align-items: end;
   gap: 2rem;
   color: $white-light;
 
@@ -37,8 +39,6 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    justify-content: flex-end;
-    width: 20rem;
     z-index: 1;
 
     &:nth-child(1) { align-items: flex-start; }
@@ -54,12 +54,27 @@ footer {
       white-space: pre;
     }
 
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1rem;
+    }
+
+    address {
+      @add-mixin p;
+      flex: 1 1 16rem;
+      font-style: normal;
+
+      @add-mixin media mobile {
+        flex-basis: 100%;
+      }
+    }
+
     .social {
       display: flex;
-      flex-direction: row;
       gap: 1rem;
       align-items: center;
-      z-index: 1;
 
       .social-icon {
         width: 2rem;
@@ -73,6 +88,16 @@ footer {
     inset: 0;
     width: auto;
     height: 100%;
+  }
+
+  @add-mixin media mobile {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+
+    & > div:nth-child(n) {
+      align-items: flex-start;
+      text-align: start;
+    }
   }
 }
 </style>

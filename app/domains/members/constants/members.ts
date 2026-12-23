@@ -55,4 +55,11 @@ export const MEMBERS: Member[] = [
     logoHeight: 143,
     url: 'https://www.uliege.be/',
   },
+  {
+    name: 'Meta',
+    logo: '/img/members/meta.svg',
+    logoWidth: 948,
+    logoHeight: 191,
+    url: 'https://www.meta.com/',
+  },
 ];

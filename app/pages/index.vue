@@ -17,6 +17,8 @@
 
     <home-modules-projects />
 
+    <home-modules-executive-office />
+
     <home-modules-faq />
 
     <home-modules-contact />

@@ -85,6 +85,11 @@
         "members": {
             "title": "Our members"
         },
+        "executiveOffice": {
+            "title": "Executive office",
+            "statement": "To learn more about naKnow’s on-going and future projects, how to join the initiative…",
+            "contact": "The Executive Office is the first point of contact!"
+        },
         "contact": {
             "title": "contact",
             "description": "This section is intended for anyone wishing to contribute, participate, join or ask any question regarding our work & its scope. Experts, partners, organizations, your feedbacks are very valuable!",
